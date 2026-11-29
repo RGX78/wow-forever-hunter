@@ -1189,3 +1189,13 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
 - **Files:** sciaga-hunter.html and index.html untouched (still identical, both dated 29.11.2026).
 - Source: wow_digest/dane/2026-11-29_delta.txt (Blizzard news list, stillsixty news + Hunter 1-60, wowf.io BM leveling)
+
+## 2026-11-29 16:08 — added to the sheet
+- **Your racials got a fresh date, and nothing changed.** I re-read every racial and passive and all the numbers still match your sheet: Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan’s Precision 1% hit**, **Stoneform** and **Find Treasure**. The Races row now says "as of 29.11" so you know it was checked today.
+- **Your gun and rotation are untouched.** wowf.io's leveling guide is the same (Auto Shot, the 8-yard dead zone, buy bullets in town, let the tank build threat first) and the talent order did not move. Its damage ranks did move again (#2 BM / #18 MM / #23 SV) — that is popularity, not a class change.
+- **No hunter ability, talent or racial number changed today.** The newest Forever hotfix is still **November 25**.
+- **Looked at and left out on purpose:** the old October beta text that the news page still repeats (Wind Blessed 1%, Dwarf Earth Fury, Tauren Endurance "2% crit damage") — the **October 26 final numbers** on your sheet are the live ones, so I did not copy the outdated lines back in.
+- **Not hunter news:** Talebound arrives **December 1**, the Cuddly Seafoam Grrgle Twitch Drop runs **December 1 – December 29 at 10:00 a.m. PST**, the Celebration Pass is valid through **December 7**.
+- **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
+- **Files:** header and footer still read 29.11.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
+- Source: wow_digest/dane/2026-11-29_delta.txt (stillsixty Hunter, wowf.io BM leveling, Blizzard news list, dev-notes thread)
