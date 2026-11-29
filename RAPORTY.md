@@ -1170,3 +1170,13 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
 - **Files:** header and footer read 28.11.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-11-28_delta.txt (Questie GitHub commits, Blizzard news list, stillsixty Hunter, wowf.io BM leveling)
+
+## 2026-11-29 00:07 — added to the sheet
+- **Questie got a few more options in v12.16.0** (the Nov 28 commits): a **party icon limit** and **filter distance sliders**, so the map stops showing every party objective at once; and a **sound option** when you loot an item that starts a quest — handy so you do not miss a quest-starting drop. Install v12.16.0 from CurseForge or Wago, then type `/reload`.
+- **The Journey fix is in the same release:** a quest that has no zone of its own (dungeon quests are the usual case) is now listed under the zones of its NPCs and objects instead of disappearing.
+- **Your gun and rotation did not change.** No hunter ability, talent or racial number moved in today's sources. wowf.io's leveling guide still says Auto Shot, the 8-yard dead zone and buy bullets in town — only its damage ranks moved (#3 BM / #16 MM / #15 SV), which is popularity, not a class change.
+- **Racials checked:** every source still repeats the old October beta wording, so your sheet keeps the **October 26 final numbers** — Dwarf **Artisan's Precision 1% hit** and **Big Game Hunter 5% vs Beasts**, still your best pick for a gun-only hunter.
+- **Not hunter news:** the whole stillsixty "changed" section is the same old Oct 26 / Nov 2 / Nov 4 beta notes and Blizzard news list. Raids unchanged: Barrow Deeps opens December 9.
+- **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
+- **Files:** header and footer now read 29.11.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
+- Source: wow_digest/dane/2026-11-29_delta.txt (Questie GitHub commits, wowf.io BM leveling, Blizzard news list)
