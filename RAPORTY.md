@@ -1180,3 +1180,12 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
 - **Files:** header and footer now read 29.11.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-11-29_delta.txt (Questie GitHub commits, wowf.io BM leveling, Blizzard news list)
+
+## 2026-11-29 08:07 — no sheet change
+- **Nothing changed for your hunter today.** No ability, talent or racial number moved in the newest sources, so the sheet is untouched and still reads 29.11.2026.
+- **Racials checked again:** stillsixty's race table matches your sheet exactly — Dwarf stays your pick with **Artisan's Precision 1% hit** and **Big Game Hunter 5% vs Beasts**, and the page still prints the old **Wind Blessed 2%**, so your sheet keeps the final **3% haste**.
+- **Your gun and rotation are the same.** wowf.io's leveling guide still says Auto Shot, the 8-yard dead zone and buy bullets in town, with the same talent order. Only its damage ranks moved (#2 BM / #15 MM / #18 SV) — that is popularity, not a class change.
+- **Not hunter news:** Blizzard's news list only moved its view counters (Celebration Pass 122). Talebound arrives **December 1**, and the Cuddly Seafoam Grrgle Twitch Drop runs **December 1 – December 29 at 10:00 a.m. PST**. The newest Forever hotfix is still **November 25**.
+- **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
+- **Files:** sciaga-hunter.html and index.html untouched (still identical, both dated 29.11.2026).
+- Source: wow_digest/dane/2026-11-29_delta.txt (Blizzard news list, stillsixty news + Hunter 1-60, wowf.io BM leveling)
