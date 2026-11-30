@@ -1199,3 +1199,12 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
 - **Files:** header and footer still read 29.11.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-11-29_delta.txt (stillsixty Hunter, wowf.io BM leveling, Blizzard news list, dev-notes thread)
+
+## 2026-11-30 00:07 — added to the sheet
+- **One small addon note, nothing to relearn.** Questie's newest commits (Nov 29) are controller work only: if you ever play with a gamepad, the map tooltip now appears the first time you hover a quest or an NPC instead of at a random moment, and the addon's tooltip tests were split out so a test can't poke the game's protected code. Nothing changes for mouse and keyboard.
+- **Your gun and rotation did not change.** No hunter ability, talent or racial number moved in today's sources. wowf.io's leveling guide is the same (Auto Shot, the 8-yard dead zone, buy bullets in town, same talent order) — only its damage ranks moved (#1 BM / #13 MM / #16 SV), which is popularity, not a class change.
+- **Racials checked:** no racial page changed in this delta, so your sheet keeps the **October 26 final numbers** — Dwarf **Artisan's Precision 1% hit** and **Big Game Hunter 5% vs Beasts** stay your best pick for a gun-only hunter.
+- **Not hunter news:** stillsixty's only change is its own "checked at 00:05 UTC" stamp on the same old Oct 26 / Nov 2 / Nov 4 beta notes. The newest Forever hotfix is still **November 25**, raids still open **December 9** (Barrow Deeps).
+- **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
+- **Files:** header and footer now read 30.11.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
+- Source: wow_digest/dane/2026-11-30_delta.txt (Questie GitHub commits, wowf.io BM leveling, stillsixty news)
