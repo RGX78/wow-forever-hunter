@@ -1208,3 +1208,12 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
 - **Files:** header and footer now read 30.11.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-11-30_delta.txt (Questie GitHub commits, wowf.io BM leveling, stillsixty news)
+
+## 2026-11-30 08:07 — no sheet change
+- **Nothing changed for your hunter today.** No ability, talent, hotfix or racial number moved in today's sources, so I did not touch the sheet.
+- **Racials re-read:** stillsixty's race table matches your sheet, and the page still prints the old **Wind Blessed 2%** — your sheet keeps the **October 26 final 3% haste**. Your Dwarf picks are unchanged: **Artisan's Precision 1% hit**, **Big Game Hunter 5% vs Beasts**, **Stoneform** and **Find Treasure**.
+- **Your gun and rotation are the same.** wowf.io's leveling guide still shows "Updated Nov 19" with the same advice (Auto Shot, the 8-yard dead zone, buy bullets in town, same talent order). Only its damage ranks moved (#3 BM / #23 MM / #16 SV) — that is popularity, not a class change.
+- **Not hunter news:** Talebound's Twisted Tales arrives **December 1**, the Cuddly Seafoam Grrgle Twitch Drop runs **December 1 – December 29 at 10:00 a.m. PST**, the Celebration Pass is valid through **December 7**. The newest Forever hotfix is still **November 25**, and the raids still open **December 9**.
+- **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
+- **Files:** sciaga-hunter.html and index.html untouched (still identical, both dated 30.11.2026), nothing committed.
+- Source: wow_digest/dane/2026-11-30_delta.txt (Blizzard news list, stillsixty news + Hunter 1-60, wowforeverbuilds news, wowf.io BM leveling)
