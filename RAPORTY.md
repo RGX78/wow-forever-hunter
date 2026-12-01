@@ -1226,3 +1226,13 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
 - **Files:** header and footer still read 30.11.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-11-30_delta.txt (Questie GitHub commits, wowf.io BM leveling, stillsixty news, Blizzard news list)
+
+## 2026-12-01 00:07 — added to the sheet
+- **One small map fix from Questie, nothing to relearn.** In the newest Nov 30 commits the addon now **hides a hostile-faction turn-in NPC** for quests that both factions share — so your map stops pointing you at an NPC who will not accept your quest. Version is still **v12.16.0**, no quest data, no hunter numbers, your route is the same.
+- **Taldramir, the Whispering Wood — still nothing to farm.** Blizzard put the **"Forging Forever" video** in its news feed again on **December 1**, but it is the same creation story: **no stats, no drop source**, and the item is still **not in the game files**. I updated the old note so it says this — it stays a story, not a farming plan.
+- **Your gun, talents and racials did not change.** No ability, talent, hotfix or racial number moved today. wowf.io's leveling guide is still "Updated Nov 19" with the same advice (Auto Shot, the 8-yard dead zone, buy bullets in town, same talent order); only its damage ranks moved (#2 BM / #24 MM / #25 SV), which is popularity.
+- **Racials unchanged:** your Dwarf picks stay **Artisan's Precision 1% hit**, **Big Game Hunter 5% vs Beasts**, **Stoneform** and **Find Treasure** (October 26 final numbers). The newest Forever hotfix is still **November 25**; the raids still open **December 9**.
+- **Not hunter news:** Talebound's Twisted Tales arrives **December 1**; the Cuddly Seafoam Grrgle Twitch Drop runs **December 1 until December 29 at 10:00 a.m. PST**; the Celebration Pass is valid through **December 7**; Midnight: Echoes of the Worldcore on December 1 is retail WoW, not Forever.
+- **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
+- **Files:** header and footer now read 01.12.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
+- Source: wow_digest/dane/2026-12-01_delta.txt (Questie GitHub commits, Blizzard news list, wowf.io BM leveling, stillsixty news)
