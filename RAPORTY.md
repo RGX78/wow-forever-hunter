@@ -1236,3 +1236,13 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
 - **Files:** header and footer now read 01.12.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-12-01_delta.txt (Questie GitHub commits, Blizzard news list, wowf.io BM leveling, stillsixty news)
+
+## 2026-12-01 08:08 — added to the sheet
+- **Fox pets now have a real number.** The fox's **Trickster's Dance** raises your pet's **dodge and attack speed for 12 seconds** — before, the sheet only said "dodge and attack speed" with no duration. A fox is still a fun pick, not the strongest, but now you know exactly what you get.
+- **Your crit gear also buffs your pet.** A pet uses the **higher of your melee or ranged crit** and also gets **your Expertise**. For a gun hunter that means nearly every crit piece you wear is pet damage too — keep crit high and your pet hits harder for free.
+- **Nothing to relearn.** No hunter ability, talent, racial or hotfix number changed today. The newest Forever hotfix is still **November 25** and the raids still open **December 9**. A new client build (**1.60.1.71139**) was detected on December 1, but no source has read its talent data yet, so keep your build and rotation as they are.
+- **Racials unchanged:** your Dwarf picks stay **Artisan's Precision 1% hit**, **Big Game Hunter 5% vs Beasts**, **Stoneform** and **Find Treasure** (October 26 final numbers).
+- **Not hunter news:** the newest patch-notes items are **November 23–25** (world buffs surviving loading screens, Uldaman's Obsidian Sentinel blues back, Balance Druid and Alterac Valley reputation tuning, class mounts). The Twitch Drop runs until **December 29 at 10:00 a.m. PST** and the Celebration Pass is valid through **December 7**.
+- **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers and the full world-buff list.
+- **Files:** header and footer already read 01.12.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
+- Source: wow_digest/dane/2026-12-01_delta.txt (The Forever Era hunter guide + build header, wowclassicforever patch notes)
