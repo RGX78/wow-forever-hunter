@@ -1266,3 +1266,12 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers, the full world-buff list and now the Dec 1 hotfix text.
 - **Files:** header and footer set to 02.12.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-12-02_delta.txt (Blizzard news list, Questie GitHub commits, wowf.io BM leveling, stillsixty Hunter 1-60, wowforeverbuilds)
+
+## 2026-12-02 08:07 — no sheet change
+- **Your hunter did not change today.** This run's source delta is the same text as the earlier run today — no ability, talent, racial or hotfix number moved, so the sheet was left alone.
+- **Racial re-check:** the race bullets still match the October 26 final numbers — **Dwarf: Artisan's Precision 1% hit, Big Game Hunter 5% vs Beasts, Stoneform**; Orc Command +5% pet damage, Troll Berserking 15 s, Undead Touch of the Grave 15 s, Human Ruthless 1% crit, Tauren Plainsrunning 60%, Skyborne Wind Blessed 3% haste. One guide site still prints the old beta **Wind Blessed 2%** — the sheet keeps the final 3%.
+- **Newest hotfix post is still "WoW: Forever Hotfixes - December 1, 2026"** and still nobody has listed its lines, so there is nothing confirmed for a hunter in it. Your build and rotation stay as they are.
+- **Client build:** the UI source repo shows 12.1.7 (build 71240). That is just a build number — no talent or spell read has been published, so assume nothing changed.
+- **Not hunter news:** Talebound, Turbulent Timeways (Dec 1 – Jan 26), the Cuddly Seafoam Grrgle Twitch Drop (until December 29 at 10:00 a.m. PST), the Celebration Pass (through December 7) and the WoW 22nd Anniversary.
+- **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers, the full world-buff list and the Dec 1 hotfix text.
+- Source: wow_digest/dane/2026-12-02_delta.txt (Blizzard news list + blog, stillsixty news, Forever Era news + hunter guide, wowforeverbuilds, stillsixty Hunter 1-60, wowf.io BM leveling, wow-ui-source)
