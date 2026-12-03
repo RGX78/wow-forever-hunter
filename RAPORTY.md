@@ -1285,3 +1285,9 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers, the full world-buff list and the line-by-line text of the Dec 1 hotfix post.
 - **Files:** header and footer already read 02.12.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-12-02_delta.txt (Questie GitHub commits, Blizzard news list, stillsixty news, wowf.io BM leveling)
+
+## 2026-12-03 00:07 — added to the sheet
+- Questie is now v12.18.0: the addon scans your quest log right after a reputation standing change, so a quest unlocked by a new standing appears at once — plus small fixes (profession stations data, cleaner debug messages). Install advice updated to v12.18.0; no new quest data, your route stays the same.
+- The two dates on the sheet (header and footer) now read 03.12.2026.
+- Raids unchanged: Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40) still open on December 9 — the sheet already says so, nothing added.
+- Checked and nothing new for a hunter: wowf.io Beast Mastery leveling guide (still "Updated Nov 19", same build order and the same Auto Shot / 8-yard dead zone advice — only the popularity ranks moved), stillsixty race list (same racial numbers as the sheet; it still prints the old beta 2% Wind Blessed, the sheet keeps the final 3%), wowforeverbuilds news (newest is Nov 22), wow-ui-source (build 12.1.7 71263 — a build number only). No ability, talent or racial changed.
