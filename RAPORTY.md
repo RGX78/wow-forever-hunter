@@ -1310,3 +1310,14 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers, the full world-buff list and the Dec 1 hotfix text.
 - **Files:** header and footer already read 03.12.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-12-03_delta.txt (Blizzard news list, stillsixty news, wowf.io BM leveling, Questie GitHub commits)
+
+## 2026-12-04 00:07 — added to the sheet
+- **The raids have an exact hour now.** Barrow Deeps (10 players), Hyjal Summit (20) and Onyxia's Lair (40) unlock **globally on December 9 at 3:00 p.m. PST** — the sheet used to say only "December 9". If you want Onyxia, finish the **Drakefire Amulet** quest chain before that day.
+- **What comes after the raids:** Blizzard announced **BCCA: Fury of the Sunwell** for **January 14** — Kael'thas, the Shattered Sun Offensive and **Sunwell Plateau**. Added to the Dungeons & Raids note (it is the next content step, nothing you farm now).
+- **Questie:** the **My Journey** window is being rebuilt — it now follows **your class** through a quest chain, names the quest **you** finished and points you to the next NPC who starts or ends it. These are commits only, **no new version** (newest release is still **v12.18.0**), so there is nothing to download and your route does not change.
+- **Your hunter did not change.** No ability, talent, racial or pet number moved today. Dwarf racials stay: **Artisan's Precision 1% hit**, **Big Game Hunter 5% vs Beasts**, **Stoneform**, **Find Treasure**.
+- **No new Forever hotfix post:** the newest is still **December 1**; "Hotfixes: December 2" is for Midnight / MoP Classic / SoD / TBC Classic / Classic Era / Hardcore — **not Forever**. The client build is still **1.60.1.71139** (Dec 1), so nothing new to read.
+- **Not hunter news:** Midnight "Echoes of the Worldcore" live, Talebound, Turbulent Timeways (Dec 1 – Jan 26), the Cuddly Seafoam Grrgle Twitch Drop (until December 29 at 10:00 a.m. PST), the Celebration Pass (through December 7) and the WoW 22nd Anniversary.
+- **Still waiting** in the Queue: the unnamed Nov 11 and Nov 23 hunter fixes, the dungeon part of the Nov 19 post, the Ogre set details, the Tarnished Undermine Real numbers, the full world-buff list and the Dec 1 hotfix text.
+- **Files:** header and footer now read 04.12.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
+- Source: wow_digest/dane/2026-12-04_delta.txt (Blizzard news list + blog, stillsixty news, Forever Era news, wowforeverbuilds news, wowf.io BM leveling, Questie GitHub commits)
