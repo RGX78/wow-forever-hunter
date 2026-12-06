@@ -1379,3 +1379,14 @@ Entries appear here when the server adds something to the sheet.
 - No racial or passive changed — the stillsixty race table still matches the Oct 26 final numbers.
 - One unreadable teaser: a Wowhead headline about the Shapers' Terrace dungeon (Dec 5). Wowhead is JS-only from this server, so nothing was added; Shaper's Terrace 58–60 is already in the dungeons tab. It goes to the NEWSY queue.
 - Dates updated to 06.12.2026 in the header and footer.
+
+## 2026-12-06 08:09 — no sheet change
+- Checked the 06.12 delta: 4 sections changed (Blizzard news, stillsixty news, stillsixty Hunter 1-60, wowf.io BM leveling), but every line is the same text as this morning's 00:07 run. Only timestamps moved ("a day ago" instead of "14 hours ago", the blue tracker's "checked" clock).
+- Newest Forever hotfix is still **December 4**, already on the sheet with its hunter lines: all Hunter specs do less damage (Blizzard's note), the Lone Wolf fix, Lacerating Strikes now crits, Strider Kick +30% movement, Furious Howl −40%, and Tame Beast cannot tame a Beast above your level.
+- No racial or passive changed. stillsixty still prints Skyborne **Wind Blessed 2%** — that is the old beta value; the sheet keeps the final **3%** from the October 26 pass. Your dwarf is unchanged: Artisan's Precision +1% hit, Big Game Hunter 5% vs Beasts, Stoneform, Find Treasure.
+- Raids are still **December 9 at 3:00 p.m. PST** (Barrow Deeps 10, Hyjal Summit 20, Onyxia's Lair 40), and **BCCA: Fury of the Sunwell** is still **January 14**.
+- Checked, nothing new: Questie's December 5 commits are addon internals (still v12.18.0); wowf.io's leveling page is still "Updated Nov 19"; the Blizzard dev-notes thread still says "Updated 3 November"; stillsixty's hunter changelog still ends October 31.
+- **Not hunter news:** the retail items on the Blizzard news list (Echoes of the Worldcore, Talebound, Turbulent Timeways until January 26, the Grrgle Twitch Drop until December 29 at 10:00 a.m. PST, the Celebration Pass through December 7).
+- **Still waiting** in the Queue: the line-by-line text of the December 3 hotfix, the December 1 stamina change, the Barrow Deeps reputation-gated bosses, the unnamed November 11 and 23 hunter fixes, and the older item and world-buff details.
+- **Files:** header and footer already read 06.12.2026, so no edit — section ids, CSS and structure untouched; index.html stays identical.
+- Source: wow_digest/dane/2026-12-06_delta.txt (Blizzard news, stillsixty news + Hunter 1-60, wowf.io BM leveling)
