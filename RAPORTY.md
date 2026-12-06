@@ -1372,3 +1372,10 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the line-by-line text of the December 3 hotfix, the December 1 stamina change, the Barrow Deeps reputation-gated bosses, the unnamed November 11 and 23 hunter fixes, and the older item and world-buff details.
 - **Files:** header and footer already read 05.12.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-12-05_delta.txt (The Forever Era news + build header, wow-ui-source Forever branch, stillsixty news, wowf.io BM leveling, Questie GitHub commits)
+
+## 2026-12-06 00:07 — no sheet change
+- Checked the 06.12 delta: 5 sections changed, but every change is cosmetic — Blizzard news only moved "14 hours ago" to "a day ago", stillsixty news only updated its "checked" clock, wowf.io only shuffled its damage ranks (#4 BM / #27 MM / #23 SV).
+- Newest Forever hotfix post is still December 4, already on the sheet with its hunter lines (Lone Wolf fix, Lacerating Strikes crit, Strider Kick +30% move, Furious Howl −40%, Tame Beast level rule).
+- No racial or passive changed — the stillsixty race table still matches the Oct 26 final numbers.
+- One unreadable teaser: a Wowhead headline about the Shapers' Terrace dungeon (Dec 5). Wowhead is JS-only from this server, so nothing was added; Shaper's Terrace 58–60 is already in the dungeons tab. It goes to the NEWSY queue.
+- Dates updated to 06.12.2026 in the header and footer.
