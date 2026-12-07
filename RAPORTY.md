@@ -1409,3 +1409,14 @@ Entries appear here when the server adds something to the sheet.
 - **Sheet untouched:** no number, racial, talent or gear line needed changing, so the header and footer keep **06.12.2026** and the file was not edited.
 - **Still waiting** in the Queue: readable text of the December 7 tuning part of the Warcraft Tavern article, the December 3 hotfix text, the December 1 stamina change, the Barrow Deeps reputation-gated bosses, and the unnamed November 11 and 23 hunter fixes.
 - Source: wow_digest/dane/2026-12-07_delta.txt (Questie GitHub commits, stillsixty news, wowf.io BM leveling)
+
+## 2026-12-07 08:07 — no sheet change
+
+- **Your hunter did not change.** Today's delta touched 6 sections, but every readable line is the same text that was already checked this morning at 00:07 UTC.
+- **Raids are still coming:** Barrow Deeps, Hyjal Summit and Onyxia's Lair open **December 9 at 3:00 p.m. PST** (one shared moment worldwide), with a 1-week lockout. Both facts are already on the sheet — no rewrite needed. Remember the **Drakefire Amulet** for Onyxia's Lair.
+- **Questie:** the newest commits (hiding NPC groups by Shift-clicking a patrol path, help-text and translation clean-up) are already in the sheet's Addon line from yesterday. Still **v12.18.0**, no new quest data, nothing to download.
+- **No racial or passive moved.** The race tables in today's sources still match the October 26 finals: Dwarf **Artisan's Precision +1% hit**, **Big Game Hunter 5% vs Beasts**, **Stoneform**. stillsixty still prints the old Skyborne beta value (2%); the sheet keeps the final **3%**.
+- **Also checked, nothing new:** stillsixty reprints the old blue posts (October 26 racial notes, November 2 beta notes, launch time); wowf.io's Beast Mastery leveling page is still "Updated Nov 19" with the same advice (only popularity ranks moved: #2 Beast Mastery); wowforeverbuilds' newest item is still November 22; the Blizzard news list is retail (Echoes of the Worldcore, Talebound, the Grrgle Twitch Drop until December 29 at 10:00 a.m. PST, the Celebration Pass through December 7).
+- **Sheet untouched:** no number, racial, talent or gear line needed changing. Header and footer already read **07.12.2026**.
+- **Still waiting** in the Queue: readable text of the December 7 tuning part of the Warcraft Tavern article, the December 3 hotfix text, the December 1 stamina change, the Barrow Deeps reputation-gated bosses, and the unnamed November 11 and 23 hunter fixes.
+- Source: wow_digest/dane/2026-12-07_delta.txt (Blizzard news, stillsixty news + Hunter 1-60, wowforeverbuilds news, wowf.io BM leveling, Questie GitHub commits)
