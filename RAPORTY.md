@@ -1399,3 +1399,13 @@ Entries appear here when the server adds something to the sheet.
 - **Still waiting** in the Queue: the December 7 tuning text, the December 3 hotfix text, the December 1 stamina change, the Barrow Deeps reputation-gated bosses, the unnamed November 11 and 23 hunter fixes, and the older item and world-buff details.
 - **Files:** header and footer already read 06.12.2026; section ids, CSS and structure untouched; index.html copied so it stays identical.
 - Source: wow_digest/dane/2026-12-06_delta.txt (Questie GitHub commits, stillsixty Hunter 1-60, Warcraft Tavern news, Blizzard news, wowf.io BM leveling)
+
+## 2026-12-07 00:07 — no sheet change
+
+- **Your hunter did not change.** Today's delta only moved in three sections, and none of them carries a new hunter fact.
+- **Questie:** the December 6 commits (quest links on Forever now open the Blizzard link, Shift-click an NPC's patrol path to hide that group, Russian UI translations and internal clean-up) are already in the sheet's Addon line from yesterday's run. No version bump — the newest release is still **v12.18.0**.
+- **stillsixty** only reprints older blue posts (the October 26 racial development notes, the November 2 beta notes, and the launch time — 3:00 p.m. PST on November 4). All of it is already on the sheet or is not hunter news.
+- **wowf.io Beast Mastery leveling** is still "Updated Nov 19" with the same advice and the same talent order; only its popularity numbers moved (#8 Beast Mastery, #24 Marksmanship, #27 Survival). Nothing to rewrite.
+- **Sheet untouched:** no number, racial, talent or gear line needed changing, so the header and footer keep **06.12.2026** and the file was not edited.
+- **Still waiting** in the Queue: readable text of the December 7 tuning part of the Warcraft Tavern article, the December 3 hotfix text, the December 1 stamina change, the Barrow Deeps reputation-gated bosses, and the unnamed November 11 and 23 hunter fixes.
+- Source: wow_digest/dane/2026-12-07_delta.txt (Questie GitHub commits, stillsixty news, wowf.io BM leveling)
