@@ -1455,3 +1455,13 @@ Entries appear here when the server adds something to the sheet.
 - **Questie:** today's commits are the same December 7 batch already on the sheet plus one naming fix (factions you have not met yet). Still **v12.18.0** — nothing to download.
 - **Queue:** the Wowhead "Removed and Hidden Talents" item is now handled by the Dec 7 fix; the rest of the queue is unchanged.
 - Source: wow_digest/dane/2026-12-08_delta.txt + Blizzard's "WoW: Forever Hotfixes - December 7, 2026" page (read directly, published Dec 8 01:19 UTC)
+
+## 2026-12-08 16:07 — added to the sheet
+
+- **Raids start tonight — but late.** **Barrow Deeps**, **Hyjal Summit** and **Onyxia's Lair** open at **December 9, 3:00 p.m. PST**, which is **midnight CET on Wednesday, December 10** in Poland. During the European day on Dec 9 there is **no raid up** — plan the evening. **Onyxia's Lair still needs the Drakefire Amulet**, so finish that chain first. **BCCA: Fury of the Sunwell** stays **January 14**.
+- **Questie got a useful map clean-up.** The newest commits add **content-phase data for Forever**, so quests that do not exist yet in the current phase are **hidden** and stop cluttering your map. Still **v12.18.0** — nothing to download, so **/reload** is all you need once the next release ships. No hunter numbers changed.
+- **No class, talent, racial or weapon number moved today.** The race tables in today's sources are the same **October 26** finals already on the sheet: Dwarf **Artisan's Precision +1% hit**, **Big Game Hunter 5% vs Beasts**, **Stoneform**. stillsixty still prints the old Skyborne beta value (2%); the sheet keeps the final **3%**.
+- **Nothing else usable:** Blizzard's news list is retail plus the December 7 short story **"The Road to Eternity"** (lore only); stillsixty's hunter page has the same racials and rotation it had before; wowf.io's Beast Mastery page is still **"Updated Nov 19"** with the same build order (only the popularity ranks moved — Beast Mastery #3, Marksmanship #28, Survival #26).
+- **Sheet touched in two places, header/footer already correct:** the **Questie** line got the December 8 commits, and the **raids** line now spells out that Dec 9's 3:00 p.m. PST is midnight CET on Dec 10. Header sub line and footer already read **08.12.2026**.
+- **Still waiting** in the Queue: readable text of the Wowhead items (**"How Consumables Stack in WoW: Forever"**, **"Discover the Shapers' Terrace"**), the December 1 stamina change, the Barrow Deeps reputation-gated bosses, and the unnamed November 11 and 23 hunter fixes.
+- Source: wow_digest/dane/2026-12-08_delta.txt (Blizzard news, stillsixty news + Hunter 1-60, wowf.io BM leveling, Questie GitHub commits)
