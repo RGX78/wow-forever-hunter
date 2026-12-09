@@ -1475,3 +1475,8 @@ Entries appear here when the server adds something to the sheet.
 - **Sheet touched in two places, header/footer now read 09.12.2026:** the **Questie** line got the December 9 commits, and the **raids** line now says outright that today is launch day and the raids are not up during the European day.
 - **Still waiting** in the Queue: readable text of the Wowhead items (**"How Consumables Stack in WoW: Forever"**, **"Discover the Shapers' Terrace"**, **"Removed and Hidden Talents"**), the December 1 stamina change, the Barrow Deeps reputation-gated bosses, and the unnamed November 11 and 23 hunter fixes.
 - Source: wow_digest/dane/2026-12-09_delta.txt (Blizzard news + news blog, stillsixty news + Hunter 1-60, wowforeverbuilds, Warcraft Tavern, wowf.io BM leveling, Questie GitHub commits)
+
+## 2026-12-09 08:08 — added to the sheet
+- Hunter pets: the December 8 hotfix changed how pets get hit — they were getting too much hit chance from you, now they take it from your Ranged Hit Chance. Your pet's hit now matches your ranged hit instead of being higher. Nothing to change in your gear or rotation. (Blizzard, "WoW: Forever Hotfixes - December 8, 2026")
+- The hotfix list on the sheet now starts with the December 8 post; the older entries were updated so they no longer call December 7 the newest.
+- No racial or passive value changed today — the race numbers on the sheet are still the live ones.
