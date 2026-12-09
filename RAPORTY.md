@@ -1480,3 +1480,9 @@ Entries appear here when the server adds something to the sheet.
 - Hunter pets: the December 8 hotfix changed how pets get hit — they were getting too much hit chance from you, now they take it from your Ranged Hit Chance. Your pet's hit now matches your ranged hit instead of being higher. Nothing to change in your gear or rotation. (Blizzard, "WoW: Forever Hotfixes - December 8, 2026")
 - The hotfix list on the sheet now starts with the December 8 post; the older entries were updated so they no longer call December 7 the newest.
 - No racial or passive value changed today — the race numbers on the sheet are still the live ones.
+
+## 2026-12-09 16:07 — added to the sheet
+- Hunter pet hit: the December 8 hotfix (pets now gain hit chance from your Ranged Hit Chance) was already on the sheet from the morning run — nothing new to add there today.
+- Client build line: the newest Forever build is now 1.60.1.71368 (Dec 9). No source has checked its talents, so your build and rotation stay as they are.
+- Questie v12.19.0 is out — a real release, so update it from CurseForge or Wago and type /reload. No new quest data, your route does not change.
+- No racial, talent or ability number changed in today's sources. Raids still open December 9 at 3:00 p.m. PST (midnight CET at the end of Wednesday).
