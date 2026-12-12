@@ -1557,3 +1557,13 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** header sub line and footer already read **12.12.2026** — unchanged.
 - **Still waiting** in the Queue: readable text of the Wowhead items (**"How Consumables Stack"**, **"Shapers' Terrace"**, **"Removed and Hidden Talents"**), the December 1 stamina change details, the Barrow Deeps reputation-gated bosses, the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the Ogre set numbers.
 - Source: wow_digest/dane/2026-12-12_delta.txt (Questie GitHub commits, Blizzard news + news blog, stillsixty news + Hunter 1-60, wowforeverbuilds, wowf.io BM leveling)
+
+## 2026-12-12 16:07 — no sheet change
+- **Nothing new for your hunter today.** No class, ability, talent, pet or racial numbers changed in this run. The sheet is the same as this morning, so there was nothing worth editing.
+- **Racials re-checked:** the race text in the sources is still the **October 26** finals already on your sheet (Dwarf **Big Game Hunter 5% vs Beasts** + **Artisan's Precision 1% hit** + **Stoneform**). No racial or passive was re-tuned.
+- **Questie Dec 12** had only small interface commits (unfocusing a quest when you untrack it, a translation pass) plus the **"Field of Honor: Week 5" PvP tag** already noted this morning. **Still v12.19.1** — nothing new to download and your route does not change.
+- **Already on the sheet, not repeated:** the **Dec 11** Forever hotfix post and its two hunter lines (**pets take hit from your Ranged Hit Chance**, and the **locked early-development hunter talents with refunded points**), raids live since **December 9, 3:00 p.m. PST** (Barrow Deeps, Hyjal Summit, Onyxia's Lair), build **1.60.1.71401**, **Questie v12.19.1**, **BCCA: Fury of the Sunwell** on **January 14**.
+- **Not hunter news:** Blizzard's list is retail (WoW: Forever Podcast episode, Celebration Bundle, Astalor's Challenge in Season 3 Delves, PTR on Thursday Dec 3); wowforeverbuilds' newest own item is still **November 22**; wowf.io's Beast Mastery page is still **"Updated Nov 19"**.
+- **Dates:** header sub line and footer already read **12.12.2026** — unchanged.
+- **Still waiting** in the Queue: readable text of the Wowhead items (**"How Consumables Stack"**, **"Shapers' Terrace"**, **"Removed and Hidden Talents"**), the December 1 stamina change details, the Barrow Deeps reputation-gated bosses, the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the Ogre set numbers.
+- Source: wow_digest/dane/2026-12-12_delta.txt (Blizzard news + news blog, stillsixty news + Hunter 1-60, wowforeverbuilds, wowf.io BM leveling, Questie GitHub commits)
