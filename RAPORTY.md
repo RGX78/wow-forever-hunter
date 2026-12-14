@@ -1616,4 +1616,4 @@ Entries appear here when the server adds something to the sheet.
 - **Not hunter news:** Blizzard's news pages still list retail **Midnight** items plus the December 11 Forever hotfix post; stillsixty's news page and blue tracker only repeat the October 26 / September 22 posts and the known December 9/11 hunter lines; wowf.io's Beast Mastery page is still **"Updated Nov 19"**.
 - **Dates:** header sub line and footer already read **14.12.2026**.
 - **Still waiting** in the Queue: readable text of the Wowhead items (**"How Consumables Stack"**, **"Shapers' Terrace"**, **"Removed and Hidden Talents"**), the December 1 stamina change details, the Barrow Deeps reputation-gated bosses, the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the Ogre set numbers.
-- Source: wow_digest/dane/2026-12-14_delta.txt (Questie GitHub commits, Blizzard news, stillsixty news, wow.io BM leveling)
+- Source: wow_digest/dane/2026-12-14_delta.txt (Questie GitHub commits, Blizzard news, stillsixty news, wowf.io BM leveling)
