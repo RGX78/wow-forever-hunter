@@ -1281,3 +1281,10 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-15 — Racial check: no source reported a racial or passive value change; the dev notes source itself failed (404) this run, so the racial line in the sheet is unchanged (last confirmed values: Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform; Orc Command +5% pet damage + Blood Fury 2 min; Troll Beast Slaying 5% + Berserking 15 s; Human Ruthless 1% crit + 10% Spirit; Skyborne Wind Blessed 3% haste) → no edit needed
 - 2026-12-15 — dates: header sub line + footer already read 15.12.2026 → unchanged
 - 2026-12-15 — Queue unchanged (readable text of the Warcraft Tavern Dec 4–12 articles, the Wowhead JS-only items, the Dec 1 stamina change details, the Barrow Deeps reputation-gated bosses, the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the Ogre set numbers)
+
+## 2026-12-15 entries (run 3, 16:07 UTC)
+- 2026-12-15 — Questie Dec 15 commits added to the Addon line: quest icons now share one world map pin (less world map stutter) and shared quest icons stay attached when switching world maps; still v12.20.0, no new hunter quest data or route change (Questie GitHub commits) → Essentials
+- 2026-12-15 — NOT added: the Dec 14 hotfix post (pet hit from Hunter's Ranged Hit Chance, locked early-development hunter talents with refunded points, Summon Hawk damage fix) already on the sheet; Dec 14 Questie commits already on the sheet; wowf.io BM page still "Updated Nov 19"; Blizzard news + news blog are retail Midnight items plus the Dec 11 hotfix post; stillsixty / blue tracker repeat Oct 26 / Sep 22 posts and the known Dec 8–11 hunter lines
+- 2026-12-15 — Racial check: no race source reported a change this run; sheet keeps the Oct 26 final values → no edit needed
+- 2026-12-15 — dates: header sub line + footer already read 15.12.2026 → unchanged
+- 2026-12-15 — Queue unchanged (readable text of the Warcraft Tavern Dec 4–12 articles, the Wowhead JS-only items, the Dec 1 stamina change details, the Barrow Deeps reputation-gated bosses, the unnamed Nov 11 hunter bug, the unnamed Nov 23 hunter fix, the Ogre set numbers)
