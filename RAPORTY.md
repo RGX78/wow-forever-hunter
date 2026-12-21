@@ -1802,3 +1802,8 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** header sub line and footer now read **21.12.2026**.
 - **Still waiting** in the Queue: the December 15/17/18 hotfix full class text, the Warcraft Tavern Dec 4–12 articles, the Wowhead JS-only items, the December 1 stamina change details, the Barrow Deeps reputation-gated bosses, the unnamed Nov 11 and Nov 23 hunter fixes, the Ogre set numbers, the **Hidden Ninth Boss**, **Over 250 items buffed**, Barrow Deeps final bosses loot, new 22 slot bag, Hardcore Legacy achievements, Hardcore PTR 1.60.2 notes, and **“A Letter From the WoW Forever Team”** full text.
 - Source: wow_digest/dane/2026-12-21_delta.txt (Questie commits, Blizzard news + blog, stillsixty, The Forever Era, wowf.io, wowforeverbuilds, wowclassicforever, wowforever.online, wow-ui-source, Warcraft Tavern)
+
+## 2026-12-21 08:07 — added to the sheet
+- Racial check for 21.12 written into the Essentials tab: no racial or passive value changed — Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit and Stoneform are still the live numbers (the Nov 11 hotfix only confirmed Find Treasure). The old "(re-read 23.11 / 29.11)" note was replaced.
+- Note added that the stillsixty page still prints the older Wind Blessed 2% and Human Ruthless 2%: the Oct 26 finals on the sheet stand (3% haste, 1% crit).
+- Nothing else for the hunter today: stillsixty, The Forever Era and wowf.io print the same Oct 26 racials, talents and rotation; build header still 1.60.1.71542; the December 18 hotfix body is still not readable for class text. Dates in the sheet stay 21.12.2026.
