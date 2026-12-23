@@ -1860,3 +1860,11 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** header sub line and footer already read 23.12.2026 (set on the 00:07 run today) — left as they are because the sheet was not edited.
 - **Queue unchanged:** the December 15/17/18 hotfix full class text, the Warcraft Tavern Dec 4–19 articles, the Wowhead JS-only items, the December 1 stamina change details, the Barrow Deeps reputation-gated bosses, the unnamed Nov 11/23 hunter fixes, the Ogre set numbers, the Hidden Ninth Boss, Over 250 items buffed, Barrow Deeps final bosses loot, the new 22 slot bag, Hardcore Legacy achievements, Hardcore PTR 1.60.2 notes, the full text of "A Letter From the WoW Forever Team" (Dec 19).
 - Source: wow_digest/dane/2026-12-23_delta.txt (Blizzard news, stillsixty news, wowforeverbuilds news, stillsixty Hunter 1-60, wowf.io BM leveling)
+
+## 2026-12-23 16:07 — no sheet change
+- Nothing new for a hunter in this run: the delta changed only in relative timestamps and it dropped the Questie section from the changed list (Questie has no new commits).
+- Blizzard news and stillsixty news repeat posts already covered on the sheet (raids live since Dec 9, Hardcore ruleset February 4 at 3:00 pm PST, Winter Veil presents Dec 25, Midnight Season 2 catch-up, Dec 21 hotfix headline with no readable body).
+- wowf.io BM leveling is still "Updated Nov 19" PST with the same Oct 26 racials, build order and rotation — only the popularity ranks moved (#12 BM / #22 MM / #26 SV).
+- Racial check: no racial or passive value changed; the sheet already carries the Oct 26 finals.
+- Sheet dates left at 23.12.2026 (set earlier today) because the sheet was not edited.
+- Source: wow_digest/dane/2026-12-23_delta.txt (Blizzard news, stillsixty news, wowf.io BM leveling)
