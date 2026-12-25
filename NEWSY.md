@@ -1521,3 +1521,19 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-25 — NOT added: wow-forever.online still shows client build 71619 (Dec 22) with "4 talent changes, most for Mage (3), Warrior (1)" — no hunter talent in that build's datamine; site data note still build 70291 / Oct 8
 - 2026-12-25 — Questie: no new commits; newest release still v12.22.0 (Dec 22) and it is on the Addon line already
 - 2026-12-25 — dates: sheet was not edited this run, so header sub line and footer stay at 24.12.2026
+
+## 2026-12-25 entries (run 3, 16:07 UTC)
+- 2026-12-25 — No sheet edit this run: the delta (compared with the 08:07 run today) lists 6 changed sections, but a word-by-word compare against the 2026-12-24 collection shows only (a) the Questie block: one new commit dated Dec 25 "[db] Winter's Veil quest fixes" (no details in the source, newest release still v12.22.0) and the Dec 21 "Armaments of War" line — both already reflected in the Addon line, (b) wow-forever.online going back to an older cached render (466 talents, build 70291, countdown wording — same site, not new info), and (c) wowf.io BM leveling popularity ranks moving (#6♻#12 BM) plus stillsixty "Official sources checked Dec 25" — no hunter class, ability, talent, pet or racial number moved, build header still 1.60.1.71542, so sheet text and dates were not touched (2026-12-25_delta.txt)
+- 2026-12-25 — NOT added: Blizzard news only carries covered posts (raids live since Dec 9: Barrow Deeps, Hyjal Summit, Onyxia's Lair; Hardcore ruleset live February 4; Winter Veil presents Dec 25; Holiday Build-a-Bundle and 50% savings through January 5; Midnight Season 2 catch-up; Eclipse / Worldsoul Saga; Dec 21 hotfix headline — body not readable)
+- 2026-12-25 — NOT added: stillsixty news and the blue tracker repeat the known Dec 8–9 hunter lines (pet hit from the Hunter's Ranged Hit Chance, early-development hunter talents locked with refunded points) and the Oct 26 racial pass; stillsixty Hunter 1-60 and wowf.io BM leveling print the same Oct 26 racials, talents and rotation (wowf.io still "Updated Nov 19" PST)
+- 2026-12-25 — Racial check (re-read): no racial or passive value changed; the sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste); stillsixty's older Wind Blessed 2% / Human Ruthless 2% lines not used → no edit needed
+- 2026-12-25 — dates: sheet header sub line and footer read 24.12.2026 (set on the 2026-12-24 run) → left unchanged because the sheet was not edited
+- 2026-12-25 — Queue unchanged: the WoW Forever Hotfixes December 15/17/18 full class text, the Warcraft Tavern Dec 4–19 articles, the Wowhead JS-only items, the December 1 stamina change details, the Barrow Deeps reputation-gated bosses, the unnamed Nov 11/23 hunter fixes, the Ogre set numbers, the Hidden Ninth Boss, Over 250 items buffed, Barrow Deeps final bosses loot, new 22 slot bag, Hardcore Legacy achievements, Hardcore PTR 1.60.2 notes, the full text of "A Letter From the WoW Forever Team" (Dec 19)
+
+## Queue (to add in future runs)
+- WoW Forever Hotfixes December 15/17/18 full class text (bodies not readable in the scout)
+- Warcraft Tavern Dec 4–19 articles ("Will Not Always See Such Frequent Changes", POLAR world first Barrow Deeps)
+- Wowhead Forever news / Blue tracker Forever (JS-only pages — no readable text from this server)
+- December 1 stamina change details; Barrow Deeps reputation-gated bosses; unnamed Nov 11/23 hunter fixes
+- Ogre set numbers; Hidden Ninth Boss; Over 250 items buffed; Barrow Deeps final bosses loot; new 22 slot bag
+- Hardcore Legacy achievements; Hardcore PTR 1.60.2 notes; "A Letter From the WoW Forever Team" (Dec 19) full text
