@@ -1954,3 +1954,14 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** the sheet was not edited, so its header sub line and footer still read **26.12.2026** (set by the 00:07 run today).
 - **Queue unchanged:** December 15/17/18 hotfix full class text, Warcraft Tavern Dec 4–19 articles, Wowhead JS-only items, December 1 stamina details, Barrow Deeps reputation-gated bosses, unnamed November 11/23 hunter fixes, Ogre set numbers, Hidden Ninth Boss, Over 250 items buffed, Barrow Deeps final bosses loot, new 22 slot bag, Hardcore Legacy achievements, Hardcore PTR 1.60.2 notes, "A Letter From the WoW Forever Team" (Dec 19) full text.
 - Source: wow_digest/dane/2026-12-26_delta.txt (Blizzard news, stillsixty news, stillsixty Hunter 1-60, wowf.io BM leveling, Questie)
+
+## 2026-12-26 16:07 — no sheet change
+- **Delta 2026-12-26 (16:07 run, compared with the 00:07 run today):** 3 sections flagged as changed — Blizzard news, stillsixty news + stillsixty Hunter 1-60, wowf.io BM leveling. A word-by-word compare with the 2026-12-25 collection shows timing/rank noise only.
+- **Blizzard news:** list order and "N days ago" counters shifted (Podcast entry moved from 22 to 23 days ago, Talebound from 24 to 25). No new post, no hunter news.
+- **stillsixty news + Hunter 1-60:** only the "Official sources checked" times moved (29 → 51 min, 2 → 5 min ago) — text otherwise identical.
+- **wowf.io BM leveling:** popularity ranks reshuffled to #8 Beast Mastery / #21 Marksmanship / #24 Survival Damage (was #2 / #25 / #28), still stamped "Updated Nov 19 (Thu) PST" — same guide, same numbers, so nothing to put on the sheet.
+- **Questie:** newest release is still v12.22.1 (Dec 25: keeps typed chat text on shift-click of a quest link, Winter's Veil quest fixes) — already on the sheet's Addon line.
+- **Racial check:** no racial or passive change in any source; the sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform).
+- **Dates:** sheet not edited, header sub line and footer still read 26.12.2026.
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-26_delta.txt (Blizzard news, stillsixty news, stillsixty Hunter 1-60, wowf.io BM leveling, Questie)
