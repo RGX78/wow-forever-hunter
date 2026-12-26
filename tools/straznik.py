@@ -179,13 +179,22 @@ def check(args):
         notes.append(f"data w sciadze: {newest_sheet.strftime('%d.%m.%Y')}")
 
     # 4) build number — tylko NAJNOWSZY (najwyzszy) build z raportu musi byc w sciadze;
-    #    raporty wymieniaja tez starsze buildy, ktorych sciaga nie musi trzymac
-    builds = sorted(set(re.findall(r"1\.60\.\d+\.\d+", last["body"])),
-                    key=lambda b: tuple(int(x) for x in b.split(".")))
+    #    raporty wymieniaja tez starsze buildy, ktorych sciaga nie musi trzymac.
+    #    UWAGA: w raporcie bywaja ARCHIWALNE buildy (np. beta 1.60.1.69876 z wowforeversite),
+    #    ktore licza sie wieksze niz aktualny, ale nie sa newest — dlatego porownujemy
+    #    z najwyzszym buildem w SCIADZE i cieszymy sie, jesli sciaga ma nowszy.
+    def _bv(v):
+        return tuple(int(x) for x in v.split("."))
+
+    builds = sorted(set(re.findall(r"1\.60\.\d+\.\d+", last["body"])), key=_bv)
+    sheet_builds = sorted(set(re.findall(r"1\.60\.\d+\.\d+", html)), key=_bv)
     if builds:
         b = builds[-1]
         short = b.split(".")[-1]
-        if b not in html and short not in html:
+        newest_sheet = sheet_builds[-1] if sheet_builds else None
+        if newest_sheet and _bv(newest_sheet) >= _bv(b):
+            notes.append(f"najnowszy build w raporcie: {b} (archiwalny), sciaga ma nowszy: {newest_sheet}")
+        elif b not in html and short not in html:
             alerts.append(f"raport podaje najnowszy build {b}, ktorego nie ma w sciadze")
 
     # 5) sprzecznosci
