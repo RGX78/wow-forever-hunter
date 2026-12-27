@@ -1553,3 +1553,15 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-26 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste)
 - 2026-12-26 — dates: sheet header sub line + footer already read 26.12.2026 (set on the 00:07 run) → left unchanged because the sheet was not edited
 - 2026-12-26 — Queue unchanged
+
+
+## 2026-12-27 entries (run 1, 00:07 UTC)
+- 2026-12-27 — No sheet edit this run: the delta (compared with the 16:07 run on 2026-12-26) flags 21 sections as changed, but a word-by-word compare of the 2026-12-26 and 2026-12-27 collections shows not one hunter fact moved (2026-12-27_delta.txt)
+- 2026-12-27 — What actually differs: stillsixty only moved its "Official sources checked" stamps (checked Dec 27, 00:05 UTC for the forums, Dec 26, 23:57 UTC for Blizzard news; the "update delayed" note is gone and the blue-tracker digest now prints the Dec 19 letter in full), and its Hunter 1-60 page dropped the "Showing saved posts..." banner and prints "Post updated Dec 11, 2026" — same Dec 8–9 hunter lines, same Oct 26 racials
+- 2026-12-27 — wowf.io BM leveling: only popularity ranks shuffled (#10 BM / #23 MM / #25 SV, was #8 / #21 / #24) — still "Updated Nov 19" PST, same build order and rotation
+- 2026-12-27 — Racial check (re-read): no racial or passive value changed — the sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste). The Oct 15 "Earth Fury / Savage" lines still printed in the wowclassicforever patch notes are superseded beta text and are not used
+- 2026-12-27 — NOT added: Blizzard news / blog repeats covered posts (Barrow Deeps, Hyjal Summit and Onyxia's Lair raids live since Dec 9, Hardcore ruleset February 4 at 3:00 p.m. PST, Winter Veil presents Dec 25, Holiday Build-a-Bundle and 50% savings through January 5, Midnight Season 2 catch-up, Eclipse / Worldsoul Saga, Dec 21 hotfix headline with no readable body, BCCA: Fury of the Sunwell January 14)
+- 2026-12-27 — NOT added: Questie newest release is still v12.22.1 (Dec 25: keeps typed chat text when shift-clicking a quest link, Winter's Veil quest fixes) — already on the sheet's Addon line; wow-ui-source (forever) newest build still 12.1.7 (71586) from Dec 18
+- 2026-12-27 — NOT added: Warcraft Tavern Dec 17–19 articles (camping buffs, more herbs per node, Paladin & Warlock riding skill, "will not always see such frequent changes") and the wowclassicforever / wowforeversite Hunter pages carry no hunter numbers past what the sheet already has
+- 2026-12-27 — dates: sheet header sub line and footer still read 26.12.2026 → left unchanged because the sheet was not edited
+- 2026-12-27 — Queue unchanged

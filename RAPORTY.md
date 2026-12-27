@@ -1965,3 +1965,15 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** sheet not edited, header sub line and footer still read 26.12.2026.
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-26_delta.txt (Blizzard news, stillsixty news, stillsixty Hunter 1-60, wowf.io BM leveling, Questie)
+
+
+## 2026-12-27 00:07 — no sheet change
+- **Delta 2026-12-27 (00:07 UTC run, compared with the 16:07 run on 2026-12-26):** the scout flags 21 sections as changed, but a word-by-word compare of the December 26 and December 27 collections shows **no hunter fact moved** — no ability, talent, pet or racial number, no new post.
+- **stillsixty:** only its "Official sources checked" stamps moved (December 27, 00:05 UTC for the forums; December 26, 23:57 UTC for Blizzard news) — the "update delayed" note is gone and the blue-tracker digest now prints the December 19 letter in full. The Hunter 1-60 page dropped the "Showing saved posts" banner and shows "Post updated Dec 11, 2026" — same December 8–9 hunter lines (pet hit from the Hunter's **Ranged Hit Chance**; early-development hunter talents locked with refunded points) and the same October 26 racials.
+- **wowf.io BM leveling:** popularity ranks only — #10 Beast Mastery / #23 Marksmanship / #25 Survival (was #8 / #21 / #24), still stamped **"Updated Nov 19"** PST, same build order and rotation.
+- **Blizzard news and blog:** covered posts only — raids live since December 9 (Barrow Deeps, Hyjal Summit, Onyxia's Lair), Hardcore ruleset on February 4 at 3:00 p.m. PST, Winter Veil presents on December 25, Holiday Build-a-Bundle and 50% savings through January 5, Midnight Season 2 catch-up, Eclipse / Worldsoul Saga, December 21 hotfix headline with no readable body, BCCA: Fury of the Sunwell on January 14.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**). The old "Earth Fury / Savage" lines in the wowclassicforever patch notes are superseded beta text and are not used.
+- **Questie / client:** newest Questie release is still **v12.22.1** (December 25); newest Forever client build in wow-ui-source is still **12.1.7 (71586)** from December 18 — nothing new.
+- **Dates:** the sheet was not edited, so its header sub line and footer still read **26.12.2026**.
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-27_delta.txt (Blizzard news + blog, stillsixty news, stillsixty Hunter 1-60, wowf.io BM leveling, Questie, wow-ui-source, plus the Forever guide pages)
