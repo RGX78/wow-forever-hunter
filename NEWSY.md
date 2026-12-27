@@ -1565,3 +1565,12 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-27 — NOT added: Warcraft Tavern Dec 17–19 articles (camping buffs, more herbs per node, Paladin & Warlock riding skill, "will not always see such frequent changes") and the wowclassicforever / wowforeversite Hunter pages carry no hunter numbers past what the sheet already has
 - 2026-12-27 — dates: sheet header sub line and footer still read 26.12.2026 → left unchanged because the sheet was not edited
 - 2026-12-27 — Queue unchanged
+
+## 2026-12-27 entries (run 2, 08:07 UTC)
+- 2026-12-27 — No sheet edit this run: the delta (compared with the 00:07 run today) flags 5 sections as changed (Blizzard news, stillsixty news, Warcraft Tavern, stillsixty Hunter 1-60, wowf.io BM leveling), but a word-by-word compare of the 2026-12-26 16:07 collection and the 2026-12-27 08:07 collection shows no hunter fact moved (2026-12-27_delta.txt)
+- 2026-12-27 — What actually differs: Blizzard news "N days ago" counters clicked up by one; stillsixty only moved its "Official sources checked" stamps and dates to Dec 27; Warcraft Tavern just re-rendered the same Forever news list (Dec 17-23 items, the Dec 11 pair dropped off page 1) and its "Recent Blue Posts" sidebar switched to retail Midnight posts; Questie (same v12.22.1 from Dec 25) and wow-ui-source (still 12.1.7 / 71586 from Dec 18) unchanged
+- 2026-12-27 — wowf.io BM leveling: only popularity ranks shuffled (#4 BM / #21 MM / #28 SV, was #8 / #21 / #24) — page still says "Updated Nov 19" PST, same Oct 26 racials, build order and rotation
+- 2026-12-27 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste)
+- 2026-12-27 — NOT added: Warcraft Tavern Dec 21-23 headlines (Transmute Crystals for Gold in Shaper's Terrace, Arcane and Fire Mage buffs coming, "will not always see such frequent changes") are not hunter news and have no readable body in the scout; the WoW Forever Hotfixes Dec 18 body is still not readable
+- 2026-12-27 — dates: sheet header sub line and footer already read 27.12.2026 (fixed by commit d1bc39e after the 00:07 run) -> left unchanged because the sheet was not edited
+- 2026-12-27 — Queue unchanged

@@ -1977,3 +1977,15 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** the sheet was not edited, so its header sub line and footer still read **26.12.2026**.
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-27_delta.txt (Blizzard news + blog, stillsixty news, stillsixty Hunter 1-60, wowf.io BM leveling, Questie, wow-ui-source, plus the Forever guide pages)
+
+## 2026-12-27 08:07 — no sheet change
+- **Delta:** 5 sections flagged as changed vs the 00:07 UTC run today (Blizzard news, stillsixty news, Warcraft Tavern, stillsixty Hunter 1-60, wowf.io BM leveling), but a word-by-word compare of the December 26 evening and December 27 morning collections shows **no hunter fact moved** — no ability, talent, pet or racial number, no new hunter post.
+- **Blizzard news:** only the "N days ago" counters moved (e.g. Holiday Savings 8 -> 9 days ago, Hardcore ruleset 9 -> 10 days ago). Same posts, nothing new.
+- **stillsixty:** only its "Official sources checked" stamps moved to December 27; news, blue tracker and the Hunter 1-60 page print the same December 8-9 hunter lines (pet hit from the Hunter's **Ranged Hit Chance**; early-development hunter talents locked with refunded points) and the same October 26 racials.
+- **Warcraft Tavern:** the Forever news list re-rendered — same December 17-23 items, the December 11 pair scrolled off page 1, and the "Recent Blue Posts" sidebar switched to retail Midnight posts. Headlines like "Transmute Crystals for Gold in Shaper's Terrace" (Dec 23) and "Arcane and Fire Mage Buffs" (Dec 21) are **not hunter news** and have no readable body in the scout.
+- **wowf.io BM leveling:** popularity ranks only — #4 Beast Mastery / #21 Marksmanship / #28 Survival (was #8 / #21 / #24), page still stamped **"Updated Nov 19"** PST, same build order and rotation.
+- **Questie / client:** newest Questie release is still **v12.22.1** (December 25, already on the sheet's Addon line); newest Forever client build in wow-ui-source is still **12.1.7 (71586)** from December 18.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**).
+- **Dates:** the sheet was not edited, so its header sub line and footer still read **27.12.2026** (already fixed by commit d1bc39e).
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-27_delta.txt (Blizzard news, stillsixty news, Warcraft Tavern, stillsixty Hunter 1-60, wowf.io BM leveling, Questie, wow-ui-source)
