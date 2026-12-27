@@ -1989,3 +1989,15 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** the sheet was not edited, so its header sub line and footer still read **27.12.2026** (already fixed by commit d1bc39e).
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-27_delta.txt (Blizzard news, stillsixty news, Warcraft Tavern, stillsixty Hunter 1-60, wowf.io BM leveling, Questie, wow-ui-source)
+
+## 2026-12-27 16:07 — added to the sheet
+- **Questie Dec 27 commits — dungeon quests get purple map icons.** Dungeon quests now show with **purple map icons**, so you can spot them on the map next to normal quests before you walk into a dungeon. The second Dec 27 commit is documentation only (security notes about Forever restrictions, protected frames and taint).
+- **No new download:** the newest Questie release is still **v12.22.1** (Dec 25) — if you already have it, there is nothing to update. No new hunter quest data, your route does not change.
+- **Sheet edit (Addon line only):** a new **Dec 27** note was appended at the end of the Questie line (the version pointer still says v12.22.1 as of 25.12). Section ids, CSS and layout untouched.
+- **Dates:** the sheet header sub line and footer already read **27.12.2026** (both occurrences), so they were left as they are.
+- **No other hunter news today:** Blizzard news / blog repeat covered posts (raids live since December 9, Hardcore ruleset February 4 at 3:00 p.m. PST, Winter Veil presents December 25, Holiday Build-a-Bundle and 50% savings through January 5, Midnight Season 2 catch-up, the December 21 hotfix headline with no readable body).
+- **stillsixty:** only its "Official sources checked" stamps moved (December 27, 15:56 UTC); the hunter lines are the same December 8–9 ones (pet hit from the Hunter's **Ranged Hit Chance**; early-development hunter talents locked with refunded points).
+- **wowf.io BM leveling:** only popularity ranks shuffled (#14 Beast Mastery / #23 Marksmanship / #27 Survival, was #4 / #21 / #28); the page still says **"Updated Nov 19"** PST with the same build order and rotation.
+- **Racial check (re-read):** no racial or passive value changed — the sheet keeps the **October 26** finals (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**).
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-27_delta.txt (Questie GitHub commits, Blizzard news, stillsixty news, wowf.io BM leveling)

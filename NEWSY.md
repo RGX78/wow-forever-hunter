@@ -1574,3 +1574,12 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-27 — NOT added: Warcraft Tavern Dec 21-23 headlines (Transmute Crystals for Gold in Shaper's Terrace, Arcane and Fire Mage buffs coming, "will not always see such frequent changes") are not hunter news and have no readable body in the scout; the WoW Forever Hotfixes Dec 18 body is still not readable
 - 2026-12-27 — dates: sheet header sub line and footer already read 27.12.2026 (fixed by commit d1bc39e after the 00:07 run) -> left unchanged because the sheet was not edited
 - 2026-12-27 — Queue unchanged
+
+## 2026-12-27 entries (run 3, 16:07 UTC)
+- 2026-12-27 — ADDED (sheet edited): Questie commits from **Dec 27** — dungeon quests now show with **purple map icons** (easy to spot next to normal quests before you walk into a dungeon); the other commit is documentation only (security notes about Forever restrictions, protected frames and taint). Still **v12.22.1**, so nothing new to download — no new hunter quest data, route unchanged (Questie GitHub commits, Dec 27) → t-ess (Addon line: new Dec 27 note appended at the end of the line)
+- 2026-12-27 — dates: sheet header sub line + footer already read 27.12.2026 (both occurrences) — left unchanged
+- 2026-12-27 — NOT added: Blizzard news / blog unchanged (raids live since Dec 9, Hardcore Feb 4 at 3:00 p.m. PST, Winter Veil presents Dec 25, Holiday Build-a-Bundle + 50% savings until January 5, Midnight Season 2 catch-up, Eclipse / Worldsoul Saga, Dec 21 hotfix headline with no readable body)
+- 2026-12-27 — NOT added: stillsixty only moved its "Official sources checked" stamps to Dec 27, 15:56 UTC; same Dec 8-9 hunter lines (pet hit from the Hunter's Ranged Hit Chance, early-development hunter talents locked with refunded points)
+- 2026-12-27 — NOT added: wowf.io BM leveling only shuffled popularity ranks (#14 BM / #23 MM / #27 SV, was #4 / #21 / #28); page still says "Updated Nov 19" PST, same build order and rotation
+- 2026-12-27 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste)
+- 2026-12-27 — Queue unchanged
