@@ -1593,3 +1593,13 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-28 — NOT added: Warcraft Tavern Dec 17-19 headlines (Paladin and Warlock riding skill hotfix, camping buffs no longer removed by class buffs, Mage buffs coming, "will not always see such frequent changes") — not hunter news and no readable hunter body in the scout; Wowhead Forever news and blue tracker are still JS-only (unreadable)
 - 2026-12-28 — dates: sheet header sub line and footer still read 27.12.2026 → left unchanged because the sheet was not edited
 - 2026-12-28 — Queue unchanged
+
+## 2026-12-28 entries (run 2, 08:07 UTC)
+- 2026-12-28 — No sheet edit this run: the delta (compared with the 2026-12-28 00:07 collection) flags 4 sections, but comparing the two full collections word by word shows no hunter fact moved (2026-12-28_delta.txt)
+- 2026-12-28 — What actually differs: Blizzard news is byte-identical (same "N days ago" counters); stillsixty news only moved its "Official sources checked" stamps (Dec 28, 07:25 UTC); stillsixty Hunter 1-60 text is identical
+- 2026-12-28 — wowf.io BM leveling: only a "Tier Sets" link added in the site menu (and popularity ranks shuffled: #7 BM / #28 MM / #26 SV) — page still says "Updated Nov 19" PST, same build order and rotation
+- 2026-12-28 — Questie: the "Questie" section grew by one commit headline from Dec 27 ("Show a dungeon entrance icon once for a quest started by an item many monsters drop") — already summarized on the sheet's Addon line from the Dec 27 run; newest release still v12.22.1 (Dec 25); wow-ui-source still 12.1.7 (71586) from Dec 18
+- 2026-12-28 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste). stillsixty's Humans/Skyborne text still prints the older Ruthless and Wind Blessed 2% numbers — superseded by the Oct 26 pass, not used
+- 2026-12-28 — NOT added: stillsixty blue-tracker list unchanged (Dec 14 raid items update now live, Dec 12 class tuning posts are Warrior/Mage only, Dec 9 hunter lines already on the sheet), Wowhead sections still JS-only
+- 2026-12-28 — dates: sheet header sub line and footer still read 27.12.2026 → left unchanged because the sheet was not edited
+- 2026-12-28 — Queue unchanged

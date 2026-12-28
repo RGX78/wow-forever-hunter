@@ -2014,3 +2014,15 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** the sheet was not edited, so its header sub line and footer still read **27.12.2026**.
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-28_delta.txt (all 16 readable sections; Wowhead JS sections ignored)
+
+## 2026-12-28 08:07 — no sheet change
+- **Delta:** 4 sections flagged (Blizzard news, stillsixty news, stillsixty Hunter 1-60, wowf.io BM leveling, plus Questie), but comparing the December 28 00:07 and December 28 08:07 collections word by word shows **no hunter fact moved** — no ability, talent, pet or racial number changed, no new hunter post.
+- **stillsixty:** only its "Official sources checked" stamps moved to December 28, 07:25 UTC; the Hunter 1-60 page text is identical (same December 8–9 hunter lines, same October 26 racials).
+- **Blizzard news:** byte-identical to the 00:07 collection (same post list, same "days ago" counters — raids live since December 9, Hardcore ruleset February 4 at 3:00 p.m. PST, December 21 hotfix headline with no readable body).
+- **wowf.io BM leveling:** only a "Tier Sets" link was added to the site menu and popularity ranks shuffled (#7 Beast Mastery / #28 Marksmanship / #26 Survival, was #16 / #21 / #28). Page still stamped "Updated Nov 19" PST, same build order and rotation.
+- **Questie / client:** the section gained one already-known December 27 commit headline ("show a dungeon entrance icon once for a quest started by an item many monsters drop") — those December 27 dungeon-icon commits were already added to the sheet on December 27. Newest release is still **v12.22.1** (December 25); newest Forever client build in wow-ui-source is still **12.1.7 (71586)** from December 18.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**). stillsixty's Human and Skyborne blurbs still print the older Ruthless and Wind Blessed 2% numbers — superseded by the October 26 pass.
+- **Not added:** stillsixty blue-tracker list unchanged (December 14 raid items update now live; December 12 tuning posts are Warrior and Mage only). Wowhead Forever news and blue tracker are still JavaScript-only (unreadable).
+- **Dates:** the sheet was not edited, so its header sub line and footer still read **27.12.2026**.
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-28_delta.txt (compared against 2026-12-28.txt from the 00:07 run)
