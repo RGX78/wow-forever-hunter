@@ -2026,3 +2026,13 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** the sheet was not edited, so its header sub line and footer still read **27.12.2026**.
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-28_delta.txt (compared against 2026-12-28.txt from the 00:07 run)
+
+## 2026-12-28 16:07 — added to the sheet
+- **Questie v12.23.0 is out** (released Dec 28) — a real release, so update it from CurseForge or Wago and type **/reload**.
+- **What the Dec 28 commits fix:** unfinished **party quest markers** stay on the map when another objective completes, old party objectives no longer linger in open tooltips, and **quest tooltips show for nearby objects outside the zone map**.
+- Written into the **Addon line in Essentials (t-ess)**: version bumped to **v12.23.0** (was v12.22.1) and a new **Dec 28** note appended; no new hunter quest data, so your quest route does not change.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**).
+- **Not added:** stillsixty only moved its "Official sources checked" stamps to Dec 28 16:05 UTC; Blizzard news only advanced its "N days ago" counters; wowf.io BM leveling is still "Updated Nov 19" PST with the same build order.
+- **Dates:** header sub line and footer already read **28.12.2026** (both occurrences), so they were left as they are.
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-28_delta.txt (compared against the 08:07 run today)

@@ -1603,3 +1603,12 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-28 — NOT added: stillsixty blue-tracker list unchanged (Dec 14 raid items update now live, Dec 12 class tuning posts are Warrior/Mage only, Dec 9 hunter lines already on the sheet), Wowhead sections still JS-only
 - 2026-12-28 — dates: sheet header sub line and footer still read 27.12.2026 → left unchanged because the sheet was not edited
 - 2026-12-28 — Queue unchanged
+
+## 2026-12-28 entries (run 3, 16:07 UTC)
+- 2026-12-28 — ADDED (sheet edited): Questie **v12.23.0 is out** (release published Dec 28) — real release, update from CurseForge or Wago then /reload. Dec 28 commits: unfinished **party quest markers** no longer disappear when another objective completes, old party objectives are dropped from open tooltips, and **quest tooltips now show for nearby objects outside the zone map**. Fixes only, no new hunter quest data, route unchanged (Questie GitHub commits + release v12.23.0, Dec 28) → t-ess (Addon line: version bumped to v12.23.0, new Dec 28 note appended)
+- 2026-12-28 — dates: sheet header sub line + footer already read 28.12.2026 (both occurrences) — left unchanged
+- 2026-12-28 — NOT added: stillsixty news only moved its "Official sources checked" stamps to Dec 28, 16:05 UTC — same Dec 8-9 hunter lines (pet hit from the Hunter's Ranged Hit Chance, early-development hunter talents locked with refunded points)
+- 2026-12-28 — NOT added: Blizzard news "N days ago" counters clicked up by one; no new Forever post (raids live since Dec 9, Hardcore Feb 4 3:00 p.m. PST, Winter Veil Dec 25, Holiday Bundle until Jan 5)
+- 2026-12-28 — NOT added: wowf.io BM leveling still "Updated Nov 19" PST, same build order and rotation; only popularity ranks shuffled
+- 2026-12-28 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste)
+- 2026-12-28 — Queue unchanged
