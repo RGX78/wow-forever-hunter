@@ -2001,3 +2001,16 @@ Entries appear here when the server adds something to the sheet.
 - **Racial check (re-read):** no racial or passive value changed — the sheet keeps the **October 26** finals (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**).
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-27_delta.txt (Questie GitHub commits, Blizzard news, stillsixty news, wowf.io BM leveling)
+
+## 2026-12-28 00:07 — no sheet change
+- **Delta:** 21 sections flagged as changed vs the December 27 16:07 UTC collection, but a word-by-word compare of the two collections shows **no hunter fact moved** — no ability, talent, pet or racial number, no new hunter post.
+- **stillsixty:** only its "Official sources checked" stamps moved (December 27 23:39 UTC and December 28 00:01 UTC; previously December 27 15:56 UTC). The same December 8–9 hunter lines and the same October 26 racials.
+- **Blizzard news / blog:** same post list re-rendered — newest items are the December 21 hotfix headline (no readable body), the December 18 Forever hotfixes and "Mage Tuning Incoming - December 22" (mages only). Nothing for hunters.
+- **Guide pages unchanged:** stillsixty Hunter 1-60, Forever Era Hunter, wowclassicforever Hunter, wowforeversite Hunter, wow-forever.online, wowforeverbuilds and the patch notes page print the same October 26 racials, October/November talent notes and launch facts (raids live since December 9, Hardcore ruleset February 4 at 3:00 p.m. PST).
+- **wowf.io BM leveling:** only popularity ranks shuffled — #16 Beast Mastery / #21 Marksmanship / #28 Survival (was #14 / #23 / #27) — plus a new "Tier Sets" link in the site menu. Page still stamped "Updated Nov 19" PST, same build order and rotation.
+- **Questie / client:** newest release is still **v12.22.1** (December 25); the December 27 commits (purple dungeon quest map icons, one-time dungeon entrance icon, security docs) were already added on December 27. Newest Forever client build in wow-ui-source is still **12.1.7 (71586)** from December 18.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**).
+- **Not added:** Warcraft Tavern December 17–19 headlines (Paladin and Warlock riding skill hotfix, camping buffs no longer removed by class buffs, Mage buffs coming) — not hunter news and no readable hunter body in the scout. Wowhead Forever news and blue tracker are still JavaScript-only (unreadable).
+- **Dates:** the sheet was not edited, so its header sub line and footer still read **27.12.2026**.
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-28_delta.txt (all 16 readable sections; Wowhead JS sections ignored)
