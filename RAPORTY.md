@@ -2059,3 +2059,10 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** sheet not edited, so header and footer still read **28.12.2026**.
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-29_delta.txt (compared against the earlier run today)
+
+## 2026-12-29 16:07 — no sheet change
+- Checked the 16:07 delta against the previous collection word by word: no hunter fact moved. Only "N days ago" counters, "Official sources checked" stamps and news-list order changed.
+- Racials re-read: no racial or passive value changed; the sheet keeps the Oct 26 final numbers (Dwarf: Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform; Orc: Command +5% pet damage, Blood Fury 2 min; Troll: Beast Slaying 5%, Berserking 15 s; Human: Ruthless 1% crit, 10% Spirit; Skyborne: Wind Blessed 3% haste).
+- Questie: one new commit on Dec 29 ("Hide CLUCK! CLUCK!" — a quest blacklist entry, no hunter quest data). Newest release is still v12.23.0, already on the Addon line.
+- wowf.io BM leveling is still "Updated Nov 19" PST with the same build order and rotation; every % number in the whole collection matched the previous run (212 vs 212).
+- Wowhead Forever news and blue tracker are still JS-only (no readable text). Sheet date left at 28.12.2026 because the sheet was not edited.

@@ -1635,3 +1635,16 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-29 — NOT added: Warcraft Tavern section back in the delta but items are unchanged (Dec 18-19 hotfix posts, Prairie Wolf Pup pet tricks Dec 28, Winter Veil presents reminder Dec 28) — no hunter mechanics
 - 2026-12-29 — dates: sheet header sub line and footer still read 28.12.2026 → left unchanged because the sheet was not edited
 - 2026-12-29 — Queue unchanged
+
+
+## 2026-12-29 entries (run 3, 16:07 UTC)
+- 2026-12-29 — No sheet edit this run: the 16:07 delta flags 4 sections, but a word-by-word compare of 2026-12-28.txt vs 2026-12-29.txt shows no hunter fact moved (2026-12-29_delta.txt)
+- 2026-12-29 — What actually differs: Blizzard news is the same posts with "N days ago" counters clicked up by one (raids live since Dec 9, Hardcore Feb 4 3:00 p.m. PST, Winter Veil Dec 25, Holiday Build-a-Bundle and 50% savings until Jan 5); stillsixty only moved its "Official sources checked" stamps (Dec 29 15:44 / 15:50 UTC)
+- 2026-12-29 — Warcraft Tavern list re-shuffled: two Dec 28 items (Prairie Wolf Pup pet tricks, Winter Veil presents) moved to the top and the older Dec 11-12 items (raid gear buff, Dec 11 hotfixes) dropped off — all already logged, none has hunter mechanics
+- 2026-12-29 — wowforeverbuilds: the "Around the web" list now starts with the Dec 28 associate game director story, then "Casually Classic: hardcore mode" and the Massively OP podcast episode; the Dec 19 Paladin & Warlock riding hotfix dropped off. Also one new menu entry ("Hunter Ranged", "Pre-Raid BiS" links, race-page links) — menu/news layout only, no class or racial values
+- 2026-12-29 — wowf.io BM leveling: popularity ranks shuffled again (#12 BM / #24 MM / #27 SV); page still "Updated Nov 19" PST, same build order, same rotation; every "%" value in the whole collection is identical to the previous run (212 vs 212)
+- 2026-12-29 — Questie: only new commit is Dec 29 "Hide CLUCK! CLUCK!" (a quest blacklist entry) — the Dec 28 reputation commits (Aldor/Scryers refresh, QuestieDB contract 8) are already logged at 00:07; newest release still v12.23.0 (already on the Addon line)
+- 2026-12-29 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste)
+- 2026-12-29 — NOT added: Wowhead Forever news / blue tracker still JS-only (no readable text); no new hotfix or beta/phase post
+- 2026-12-29 — dates: sheet header sub line and footer still read 28.12.2026 → left unchanged because the sheet was not edited
+- 2026-12-29 — Queue unchanged
