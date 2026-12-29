@@ -2036,3 +2036,15 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** header sub line and footer already read **28.12.2026** (both occurrences), so they were left as they are.
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-28_delta.txt (compared against the 08:07 run today)
+
+## 2026-12-29 00:07 — no sheet change
+- **Delta:** 21 sections flagged as changed vs the December 28 16:07 UTC collection, but a word-by-word compare of the two collections shows **no hunter fact moved** — no ability, talent, pet or racial number, no new hunter post.
+- **stillsixty:** only its "Official sources checked" stamps moved (December 28 23:02 UTC and December 29 00:03 UTC; previously December 28 15:54 / 16:05 UTC). Same December 8–9 hunter lines, same October 26 racials.
+- **Blizzard news / blog, Forever Era, Warcraft Tavern, wowclassicforever patch notes, wow-forever.online and all Hunter guide pages:** identical to the last collection — no new Forever post (raids live since December 9, Hardcore ruleset February 4 at 3:00 p.m. PST, Winter Veil presents December 25, Holiday Build-a-Bundle and 50% savings through January 5).
+- **Questie:** the December 28 commit list refreshed once more — reputation fixes (refresh **Aldor** and **Scryer** quests at the one-point threshold and on first discovery, use QuestieDB for untracked faction standings, docs on QuestieDB contract 8). Those factions are TBC-era, so **no hunter quest data** and your route does not change. The December 28 party/map/tooltip fixes and **v12.23.0** are already on the sheet's Addon line.
+- **wowf.io BM leveling:** only popularity ranks shuffled (#2 Beast Mastery / #3 Marksmanship / #22 Survival). Page still stamped "Updated Nov 19" PST with the same build order and rotation.
+- **wowforeverbuilds "Around the web":** one new press headline — "World of Warcraft Forever gets a new associate game director: 'My literal dream job'" (Massively Overpowered, December 28). A staff story with no class, racial or hotfix content, so it was not put on the sheet.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**).
+- **Dates:** the sheet was not edited, so its header sub line and footer still read **28.12.2026**.
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-29_delta.txt (compared against the December 28 16:07 run; Wowhead JS-only sections ignored)
