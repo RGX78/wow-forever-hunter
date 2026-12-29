@@ -1623,3 +1623,15 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-29 — NOT added: Blizzard news / blog unchanged (raids live since Dec 9, Hardcore ruleset Feb 4 at 3:00 p.m. PST, Winter Veil Dec 25, Holiday Build-a-Bundle and 50% savings until Jan 5, Midnight Season 2 catch-up, Dec 21 hotfix headline with no readable body); Wowhead Forever news and blue tracker still JS-only (unreadable)
 - 2026-12-29 — dates: sheet header sub line and footer still read 28.12.2026 → left unchanged because the sheet was not edited
 - 2026-12-29 — Queue unchanged
+
+## 2026-12-29 entries (run 2, 08:07 UTC)
+- 2026-12-29 — No sheet edit this run: the 08:07 delta (5 sections flagged) is the same set of sources logged at 00:07; word-by-word compare of 2026-12-28.txt vs 2026-12-29.txt shows no hunter fact moved (2026-12-29_delta.txt)
+- 2026-12-29 — What actually differs: Blizzard news "N days ago" counters clicked up by one and its section header is back in the delta (same posts: raids live since Dec 9, Hardcore Feb 4 at 3:00 p.m. PST, Winter Veil Dec 25, Holiday Build-a-Bundle / 50% savings until Jan 5, Dec 21 hotfix headline with no readable body); no new Forever post
+- 2026-12-29 — Questie: the Dec 28 commit list reshuffled again (reputation refactor using QuestieDB for untracked faction standings, Aldor/Scryer refresh fixes, QuestieDB contract 8 docs). Already logged at 00:07; TBC-era factions, no hunter quest data, route unchanged; newest release still v12.23.0 (already on the Addon line)
+- 2026-12-29 — wowforeverbuilds "Around the web": only reshuffled headlines (associate game director story, hardcore mode opinion piece, podcast episode) — no class, racial or hotfix content
+- 2026-12-29 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste). stillsixty's Human/Skyborne text still prints older numbers (Ruthless, Wind Blessed 2%) — superseded, not used
+- 2026-12-29 — NOT added: stillsixty news only moved its "checked" stamps to Dec 29 07:51 / 07:55 UTC; same Dec 8-9 hunter lines (pet hit from the Hunter's Ranged Hit Chance, early-development hunter talents locked with refunded points)
+- 2026-12-29 — NOT added: stillsixty Hunter 1-60 page (Oct 31 update) re-read — same Dwarf/Orc racials, same build order, no new numbers; wowf.io BM leveling still "Updated Nov 19" PST, same rotation, only section TOC links added
+- 2026-12-29 — NOT added: Warcraft Tavern section back in the delta but items are unchanged (Dec 18-19 hotfix posts, Prairie Wolf Pup pet tricks Dec 28, Winter Veil presents reminder Dec 28) — no hunter mechanics
+- 2026-12-29 — dates: sheet header sub line and footer still read 28.12.2026 → left unchanged because the sheet was not edited
+- 2026-12-29 — Queue unchanged

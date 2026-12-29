@@ -2048,3 +2048,14 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** the sheet was not edited, so its header sub line and footer still read **28.12.2026**.
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-29_delta.txt (compared against the December 28 16:07 run; Wowhead JS-only sections ignored)
+
+## 2026-12-29 08:07 — no sheet change
+- **Nothing new for your hunter this morning.** The 08:07 collection flagged 5 sections as changed, but a word-by-word compare against yesterday's file shows **no ability, talent, pet or racial number moved** — the sheet stays as it is (dated **28.12.2026**).
+- **What actually changed:** Blizzard news only advanced its "N days ago" counters (raids live since December 9, Hardcore ruleset February 4 at 3:00 p.m. PST, Winter Veil presents December 25, Holiday Build-a-Bundle and 50% savings through January 5). No new post.
+- **Questie:** the December 28 commit list reshuffled again (reputation fixes for Aldor/Scryer, QuestieDB work). Already logged at 00:07 — TBC-era factions, no hunter quest data, your route does not change. Newest release is still **v12.23.0**, already on the sheet's Addon line.
+- **stillsixty Hunter 1-60 and wowf.io BM leveling:** re-read — same racials (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**), same build order, no new numbers.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals. (stillsixty still prints older Human/Skyborne numbers — superseded, not used.)
+- **Not added:** Warcraft Tavern items unchanged (December 18–19 hotfix posts, Prairie Wolf Pup tricks, Winter Veil reminder); wowforeverbuilds "Around the web" only reshuffled press headlines; Wowhead sections still JS-only and unreadable.
+- **Dates:** sheet not edited, so header and footer still read **28.12.2026**.
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-29_delta.txt (compared against the earlier run today)
