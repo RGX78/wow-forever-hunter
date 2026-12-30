@@ -2086,3 +2086,9 @@ Entries appear here when the server adds something to the sheet.
 - Questie, wow-ui-source, Wowhead news, blue tracker, patch notes and all hunter guides are identical to the 00:07 run. Newest Questie release is still v12.23.0, already on the Addon line.
 - No racial or passive value moved: the sheet keeps the October 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste).
 - Sheet untouched — dates in the header and footer already read 30.12.2026. Queue unchanged.
+
+## 2026-12-30 16:07 — no sheet change
+- Nothing new for the hunter in this delta (16:07 run). Blizzard news only moved its "N days ago" counters (one now says "a month"); stillsixty only changed the "omitted chars" note; wowf.io BM leveling only shuffled popularity ranks (#10 BM / #24 MM / #28 SV, page still "Updated Nov 19" PST).
+- Questie commit list is the same as the 00:07 run (Dec 29 "Hide CLUCK! CLUCK!" and the Dec 28 reputation commits, already logged); newest release is still v12.23.0, already on the Addon line.
+- No racial or passive value moved: the sheet keeps the October 26 finals. No new hotfix, beta date or class tuning post.
+- Sheet untouched — dates in the header and footer already read 30.12.2026. Queue unchanged.

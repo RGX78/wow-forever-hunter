@@ -1669,3 +1669,6 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-30 — NOT added: no new hotfix, beta/cap date, class tuning or addon release today; the long wowclassicforever patch-notes snippets are still the superseded Oct 15 beta block (Earth Fury, Savage, Blood Fury 3 min, Wind Blessed 1%)
 - 2026-12-30 — dates: sheet header sub line and footer already read 30.12.2026 (both occurrences) — left unchanged, sheet not edited
 - 2026-12-30 — Queue unchanged
+- 2026-12-30 — No sheet edit (16:07 run): no hunter fact moved — Blizzard news only its "N days ago" counters, stillsixty only its "omitted chars" note, wowf.io only popularity ranks (#10 BM / #24 MM / #28 SV) (2026-12-30_delta.txt)
+- 2026-12-30 — Questie list unchanged from 00:07 (Dec 29 "Hide CLUCK! CLUCK!", Dec 28 reputation commits already logged); newest release still v12.23.0 (already on the Addon line) (2026-12-30_delta.txt) → no tab
+- 2026-12-30 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals; sheet dates already 30.12.2026, sheet not edited
