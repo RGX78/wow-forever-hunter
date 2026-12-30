@@ -2066,3 +2066,15 @@ Entries appear here when the server adds something to the sheet.
 - Questie: one new commit on Dec 29 ("Hide CLUCK! CLUCK!" — a quest blacklist entry, no hunter quest data). Newest release is still v12.23.0, already on the Addon line.
 - wowf.io BM leveling is still "Updated Nov 19" PST with the same build order and rotation; every % number in the whole collection matched the previous run (212 vs 212).
 - Wowhead Forever news and blue tracker are still JS-only (no readable text). Sheet date left at 28.12.2026 because the sheet was not edited.
+
+## 2026-12-30 00:07 — no sheet change
+- **Nothing new for your hunter.** The delta flagged 21 sections as changed, but comparing yesterday's collection with today's word by word shows only two sections actually differ — and neither carries a hunter fact. The sheet stays as it is (dated **29.12.2026**).
+- **stillsixty:** only its "Official sources checked" stamps moved (December 29 23:31 UTC and December 30 00:01 UTC). Same hunter lines, same build order.
+- **wowf.io BM leveling:** only popularity ranks shuffled (Beast Mastery #10, Marksmanship #18, Survival #28). Page still stamped "Updated Nov 19" PST with the same build order and rotation.
+- **Everything else is identical** to yesterday: Blizzard news/blog, Forever Era, wowforeverbuilds, Warcraft Tavern, wowclassicforever patch notes, wow-forever.online, all Hunter guides, Questie and wow-ui-source.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf **Big Game Hunter 5% vs Beasts**, **Artisan's Precision 1% hit**, **Stoneform**; Orc **Command +5% pet damage**, **Blood Fury 2 min**; Troll **Beast Slaying 5%**, **Berserking 15 s**; Human **Ruthless 1% crit**, **10% Spirit**; Skyborne **Wind Blessed 3% haste**).
+- **Questie:** commit list unchanged; newest release still **v12.23.0**, already on the Addon line.
+- **Not added:** no new hotfix, beta date or class tuning post today; the long wowclassicforever snippets are still the old superseded October 15 beta text.
+- **Dates:** the sheet was not edited, so its header and footer still read **29.12.2026**.
+- **Queue unchanged.**
+- Source: wow_digest/dane/2026-12-30_delta.txt (compared against the December 29 16:07 run; Wowhead sections are JS-only and were ignored)

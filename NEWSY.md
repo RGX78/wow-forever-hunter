@@ -1648,3 +1648,13 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-29 — NOT added: Wowhead Forever news / blue tracker still JS-only (no readable text); no new hotfix or beta/phase post
 - 2026-12-29 — dates: sheet header sub line and footer still read 28.12.2026 → left unchanged because the sheet was not edited
 - 2026-12-29 — Queue unchanged
+
+## 2026-12-30 entries (run 1, 00:07 UTC)
+- 2026-12-30 — No sheet edit this run: the delta flags 21 sections vs the 2026-12-29 16:07 collection, but a section-by-section compare of 2026-12-29.txt vs 2026-12-30.txt shows only two sections differ and neither has a new hunter fact (2026-12-30_delta.txt)
+- 2026-12-30 — What actually differs: stillsixty news only moved its "Official sources checked" stamps (Dec 29 23:31 UTC and Dec 30 00:01 UTC; was Dec 29 15:44 / 15:50 UTC); wowf.io BM leveling only reshuffled popularity ranks (BM #10, MM #18, SV #28) — page still "Updated Nov 19" PST, same build order and rotation
+- 2026-12-30 — Every other section is byte-identical to yesterday's collection: Blizzard news/blog, Forever Era news, wowforeverbuilds, Warcraft Tavern, wowclassicforever patch notes, wow-forever.online, stillsixty Hunter 1-60, Forever Era Hunter, wowforeverbuilds Hunter, wowclassicforever Hunter, Wowhead (still JS-only), Questie, wow-ui-source
+- 2026-12-30 — Questie: commit list unchanged (Dec 29 "Hide CLUCK! CLUCK!", the Dec 28 reputation commits already logged); newest release still v12.23.0 on the Addon line
+- 2026-12-30 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste). stillsixty still prints older Human/Skyborne numbers — superseded, not used
+- 2026-12-30 — NOT added: no new hotfix, beta/cap date or class tuning post today; the long wowclassicforever patch-notes snippets are still the superseded Oct 15 beta block (Earth Fury, Savage, Blood Fury 3 min, Wind Blessed 1%)
+- 2026-12-30 — dates: sheet header sub line and footer read 29.12.2026 → left unchanged because the sheet was not edited
+- 2026-12-30 — Queue unchanged
