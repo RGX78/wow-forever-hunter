@@ -1658,3 +1658,14 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-30 — NOT added: no new hotfix, beta/cap date or class tuning post today; the long wowclassicforever patch-notes snippets are still the superseded Oct 15 beta block (Earth Fury, Savage, Blood Fury 3 min, Wind Blessed 1%)
 - 2026-12-30 — dates: sheet header sub line and footer read 29.12.2026 → left unchanged because the sheet was not edited
 - 2026-12-30 — Queue unchanged
+
+## 2026-12-30 entries (run 2, 08:07 UTC)
+- 2026-12-30 — No sheet edit this run: the delta flags 5 sections vs the 00:07 run today, but a word-by-word compare of 2026-12-29.txt vs 2026-12-30.txt shows every difference is timing noise (2026-12-30_delta.txt)
+- 2026-12-30 — What differs: Blizzard news only moved its "N days ago" counters (one became "a month"); stillsixty only moved its "Official sources checked" stamps (Dec 30, 07:50 / 08:00 UTC); stillsixty Hunter 1-60 only moved its "checked Dec 30" date stamps
+- 2026-12-30 — wowforeverbuilds "Around the web": one press headline swapped — "MMO Year in Review: The return of BlizzCon (September 2026)" in, the Dec 20 Taliesin and Evitel Weekly Reset out. Staff/press story, no class, racial, hotfix or date content, so not put on the sheet
+- 2026-12-30 — wowf.io BM leveling: only popularity ranks shuffled (#9 BM / #20 MM / #26 SV, was #12 / #24 / #27); page still "Updated Nov 19" PST, same build order and rotation
+- 2026-12-30 — Questie, wow-ui-source (forever), Wowhead Forever news, blue tracker, patch notes, wow-forever.online, Warcraft Tavern and all Hunter guide pages are byte-identical to the 00:07 collection; newest Questie release still v12.23.0 (on the Addon line)
+- 2026-12-30 — Racial check (re-read): no racial or passive value changed; the sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste). stillsixty's older Human/Skyborne numbers are superseded and not used
+- 2026-12-30 — NOT added: no new hotfix, beta/cap date, class tuning or addon release today; the long wowclassicforever patch-notes snippets are still the superseded Oct 15 beta block (Earth Fury, Savage, Blood Fury 3 min, Wind Blessed 1%)
+- 2026-12-30 — dates: sheet header sub line and footer already read 30.12.2026 (both occurrences) — left unchanged, sheet not edited
+- 2026-12-30 — Queue unchanged

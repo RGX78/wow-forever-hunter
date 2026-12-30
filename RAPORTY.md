@@ -2078,3 +2078,11 @@ Entries appear here when the server adds something to the sheet.
 - **Dates:** the sheet was not edited, so its header and footer still read **29.12.2026**.
 - **Queue unchanged.**
 - Source: wow_digest/dane/2026-12-30_delta.txt (compared against the December 29 16:07 run; Wowhead sections are JS-only and were ignored)
+
+## 2026-12-30 08:07 — no sheet change
+- Nothing new for the hunter today. The delta flags 5 sections, but a word-by-word compare against the 00:07 run shows only timing noise: Blizzard news "N days ago" counters, stillsixty "Official sources checked" stamps (Dec 30, 07:50 / 08:00 UTC), stillsixty Hunter 1-60 date stamps.
+- wowforeverbuilds press list swapped one headline: "MMO Year in Review: The return of BlizzCon" in, the Dec 20 Weekly Reset out — staff story, no class, racial or hotfix news.
+- wowf.io BM leveling shuffled popularity ranks only (#9 BM / #20 MM / #26 SV). Page still says "Updated Nov 19" PST with the same build order and rotation.
+- Questie, wow-ui-source, Wowhead news, blue tracker, patch notes and all hunter guides are identical to the 00:07 run. Newest Questie release is still v12.23.0, already on the Addon line.
+- No racial or passive value moved: the sheet keeps the October 26 finals (Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform, Orc Command +5% pet damage + Blood Fury 2 min, Troll Beast Slaying 5% + Berserking 15 s, Human Ruthless 1% crit + 10% Spirit, Skyborne Wind Blessed 3% haste).
+- Sheet untouched — dates in the header and footer already read 30.12.2026. Queue unchanged.
