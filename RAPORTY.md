@@ -2092,3 +2092,14 @@ Entries appear here when the server adds something to the sheet.
 - Questie commit list is the same as the 00:07 run (Dec 29 "Hide CLUCK! CLUCK!" and the Dec 28 reputation commits, already logged); newest release is still v12.23.0, already on the Addon line.
 - No racial or passive value moved: the sheet keeps the October 26 finals. No new hotfix, beta date or class tuning post.
 - Sheet untouched — dates in the header and footer already read 30.12.2026. Queue unchanged.
+
+## 2026-12-31 00:07 — no sheet change
+- **Nothing new for your hunter.** The delta flags 21 sections as changed, but a section-by-section compare against the December 30 collection shows only five files differ, and none of them carries a hunter fact. The sheet stays as it is (dated **30.12.2026**).
+- **stillsixty news:** the page grew from a short capture to a long one (navigation, tool list, old blue-post snippets). Every blue post in it is already logged — nothing new.
+- **Forever Era (news + hunter guide):** only the site build stamp moved, **1.60.1.71542 → 1.60.1.71619** — the same build already noted on the sheet as "newest build (as of 25.12)". The raids line now says "open since December 9" instead of a countdown. One older item went up the list: Mage tuning from **23 December** (Pyroblast +11%, Fire Blast +9%, Fireball base damage) — mages only, no hunter line.
+- **wowf.io BM leveling:** popularity ranks shuffled again (Beast Mastery #8, Marksmanship #26, Survival #27). Page still "Updated Nov 19" PST, same build order and rotation.
+- **wowforeverbuilds:** one press headline swapped in — "Casually Classic: How can WoW Forever's endgame be designed to last forever?" (Massively Overpowered, Dec 30); the Dec 21 Tier 1 tokens headline dropped off. Opinion piece, no class or racial numbers.
+- **Everything else is identical** to yesterday: Blizzard news/blog, wowclassicforever patch notes, wow-forever.online, both Hunter guide sets, Questie (newest release still v12.23.0), wow-ui-source, Warcraft Tavern.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste).
+- **Not added:** no new hotfix, Hardcore date, beta cap or class tuning post today. The long wowclassicforever snippets are still the superseded October 15 beta block (Earth Fury, Savage, Blood Fury 3 min, Wind Blessed 1%).
+- **Queue unchanged.** Source: wow_digest/dane/2026-12-31_delta.txt (Wowhead Forever news and blue tracker are JS-only and were ignored; three sources returned HTTP 403/404)
