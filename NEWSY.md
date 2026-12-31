@@ -1684,3 +1684,11 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-31 — NOT added: no new hotfix, Hardcore date, beta cap or class tuning post; wowclassicforever long snippets are still the superseded Oct 15 beta block; Wowhead sections JS-only, three sources 403/404
 - 2026-12-31 — dates: sheet header sub line and footer still read 30.12.2026 → left unchanged because the sheet was not edited
 - 2026-12-31 — Queue unchanged
+
+## 2026-12-31 entries (run 2, 08:07 UTC)
+- 2026-12-31 — Questie release v12.23.1 (Dec 31 commit "Bump version to v12.23.1"; it is the Dec 29 build that hides the "CLUCK! CLUCK!" quest, plus the v12.23.0 fixes) → sheet Questie line: newest version updated to v12.23.1 as of 31.12 + new note at the end of that line (Questie GitHub commits)
+- 2026-12-31 — Questie: the Dec 28 reputation commits in the same list are already logged in the sheet, so nothing else added
+- 2026-12-31 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste). stillsixty Hunter page still prints older Human/Skyborne numbers (2% haste) — superseded, not used
+- 2026-12-31 — NOT added: Blizzard news items in the delta (Hardcore Ruleset Feb 4, Holiday Build-a-Bundle, Hotfixes Dec 21 / Dec 18) are old posts already covered by earlier runs; stillsixty Hunter guide texts (races, rotations) match the sheet
+- 2026-12-31 — dates: sheet header sub line and footer already read 31.12.2026 (both occurrences)
+- 2026-12-31 — Queue unchanged

@@ -2103,3 +2103,7 @@ Entries appear here when the server adds something to the sheet.
 - **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste).
 - **Not added:** no new hotfix, Hardcore date, beta cap or class tuning post today. The long wowclassicforever snippets are still the superseded October 15 beta block (Earth Fury, Savage, Blood Fury 3 min, Wind Blessed 1%).
 - **Queue unchanged.** Source: wow_digest/dane/2026-12-31_delta.txt (Wowhead Forever news and blue tracker are JS-only and were ignored; three sources returned HTTP 403/404)
+
+## 2026-12-31 08:07 — added to the sheet
+- Questie addon: a new version is out — **v12.23.1** (31 Dec). Update it from CurseForge or Wago and type /reload. It is the 29 Dec build (the "CLUCK! CLUCK!" quest is hidden) plus the fixes from v12.23.0. No new hunter quest data, so your quest route does not change.
+- Nothing else changed for your hunter today: no new hotfix, no class or racial number change (your dwarf racials stay as on the sheet: Big Game Hunter 5% vs Beasts, Artisan's Precision +1% hit, Stoneform, Find Treasure).
