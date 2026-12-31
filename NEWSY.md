@@ -1692,3 +1692,14 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-31 — NOT added: Blizzard news items in the delta (Hardcore Ruleset Feb 4, Holiday Build-a-Bundle, Hotfixes Dec 21 / Dec 18) are old posts already covered by earlier runs; stillsixty Hunter guide texts (races, rotations) match the sheet
 - 2026-12-31 — dates: sheet header sub line and footer already read 31.12.2026 (both occurrences)
 - 2026-12-31 — Queue unchanged
+
+## 2026-12-31 entries (run 3, 16:07 UTC)
+- 2026-12-31 — No sheet edit this run: the 16:07 delta flags 4 sections (Blizzard news, stillsixty news, stillsixty Hunter 1-60, wowf.io BM leveling), but a word-by-word compare of 2026-12-30.txt vs 2026-12-31.txt shows no hunter fact moved (2026-12-31_delta.txt)
+- 2026-12-31 — What actually differs: stillsixty only moved its "Official sources checked" stamps (Dec 31, 15:59 / 16:03 UTC) and the page was captured long this time (nav, tool list, old blue posts — all already logged); Blizzard news only moved its "N days ago" counters and re-flowed the same Midnight Season 2 catch-up post
+- 2026-12-31 — stillsixty Hunter 1-60: 4 single-character diffs, all inside the "checked Dec 31" date stamps — same races, build order and rotation
+- 2026-12-31 — wowf.io BM leveling: one digit changed (popularity rank) — page still "Updated Nov 19" PST, same build order and rotation
+- 2026-12-31 — Only new % numbers in the whole collection are a repeated Mage tuning line (Pyroblast +11%, Fire Blast +9%, 13% Arcane) — mages only, nothing for hunters
+- 2026-12-31 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste)
+- 2026-12-31 — NOT added: no new hotfix, Hardcore date, beta cap, class tuning or addon release; Questie newest release still v12.23.1 (already on the Addon line), wow-ui-source still 12.1.7 (71586) from Dec 18; Wowhead Forever news / blue tracker JS-only
+- 2026-12-31 — dates: sheet header sub line and footer already read 31.12.2026 (both occurrences) — left unchanged because the sheet was not edited
+- 2026-12-31 — Queue unchanged

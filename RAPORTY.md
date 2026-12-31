@@ -2107,3 +2107,11 @@ Entries appear here when the server adds something to the sheet.
 ## 2026-12-31 08:07 — added to the sheet
 - Questie addon: a new version is out — **v12.23.1** (31 Dec). Update it from CurseForge or Wago and type /reload. It is the 29 Dec build (the "CLUCK! CLUCK!" quest is hidden) plus the fixes from v12.23.0. No new hunter quest data, so your quest route does not change.
 - Nothing else changed for your hunter today: no new hotfix, no class or racial number change (your dwarf racials stay as on the sheet: Big Game Hunter 5% vs Beasts, Artisan's Precision +1% hit, Stoneform, Find Treasure).
+
+## 2026-12-31 16:07 — no sheet change
+- No hunter fact moved: the delta flagged 4 sections but a word-by-word compare shows only timing noise. stillsixty moved its "Official sources checked" stamps (Dec 31, 15:59 / 16:03 UTC) and was captured as a long page this time (nav, tool list, old blue posts — all logged before). Blizzard news only moved its "N days ago" counters and re-flowed the same Midnight Season 2 catch-up post.
+- stillsixty Hunter 1-60: 4 single-character diffs, all in the "checked Dec 31" date stamps — same racials, build order and rotation. wowf.io BM leveling: one digit changed (a popularity rank); page still "Updated Nov 19" PST, same rotation.
+- The only new numbers in the whole collection are a repeated Mage tuning line (Pyroblast +11%, Fire Blast +9%, Arcane 13%) — mages only.
+- Racial check (re-read): nothing changed — the sheet keeps the October 26 finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste).
+- Not added: no new hotfix, Hardcore date, beta cap, class tuning or addon release. Questie newest release is still v12.23.1 (already on the Addon line); wow-ui-source newest Forever build still 12.1.7 (71586) from Dec 18.
+- Sheet dates already read 31.12.2026 (both occurrences) — left unchanged because the sheet was not edited. Queue unchanged. Source: wow_digest/dane/2026-12-31_delta.txt
