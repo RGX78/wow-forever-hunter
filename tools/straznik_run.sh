@@ -27,6 +27,18 @@ if [ "$RC" -ne 0 ] && printf '%s' "$OUT" | grep -qi "rozjechany"; then
   RC=$?
   OUT=$(cat /tmp/straznik_out_$$ 2>/dev/null)
 fi
+
+# AUTO-FIX daty (01.01.2027): robot VPS przy '— no sheet change' nie rusza daty
+# (prompt 12c4a3f nie wgrany — Hostinger blokuje ruch przychodzacy). Gdy straznik
+# zglosi alert o dacie, poprawiamy ja automatycznie i sprawdzamy raz jeszcze.
+if [ "$RC" -ne 0 ] && printf '%s' "$OUT" | grep -qi "sciaga ma date"; then
+  python "$REPO/tools/auto_fix_date.py" > /tmp/straznik_fix_$$ 2>&1
+  cat /tmp/straznik_fix_$$ 2>/dev/null
+  rm -f /tmp/straznik_fix_$$
+  python "$SCRIPT" --quiet > /tmp/straznik_out_$$ 2>&1
+  RC=$?
+  OUT=$(cat /tmp/straznik_out_$$ 2>/dev/null)
+fi
 rm -f /tmp/straznik_out_$$
 
 [ -n "$OUT" ] && printf '%s\n' "$OUT"
