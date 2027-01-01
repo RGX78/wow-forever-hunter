@@ -1703,3 +1703,13 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2026-12-31 — NOT added: no new hotfix, Hardcore date, beta cap, class tuning or addon release; Questie newest release still v12.23.1 (already on the Addon line), wow-ui-source still 12.1.7 (71586) from Dec 18; Wowhead Forever news / blue tracker JS-only
 - 2026-12-31 — dates: sheet header sub line and footer already read 31.12.2026 (both occurrences) — left unchanged because the sheet was not edited
 - 2026-12-31 — Queue unchanged
+
+## 2027-01-01 entries (run 1, 00:07 UTC)
+- 2027-01-01 — No sheet edit: the delta flags 21 sections vs the 2026-12-31 16:07 collection, but a section-by-section compare of 2026-12-31.txt vs 2027-01-01.txt shows only 4 sections differ, none with a hunter fact (2027-01-01_delta.txt)
+- 2027-01-01 — stillsixty news: only its "Official sources checked" stamps moved (Forum blue posts: Dec 31, 23:35 UTC · Blizzard news: Jan 1, 00:01 UTC); no new blue post, the Mage tuning item is still the Dec 21/22 one
+- 2027-01-01 — Forever Era (news + hunter guide): the launch countdown block was replaced by a "Happy 2027!" new-year banner; build stamp unchanged (1.60.1.71619), same hunter guide text
+- 2027-01-01 — wowf.io BM leveling: one digit changed in a popularity rank (#11 BM / #21 MM / #28 SV, was #24 MM); page still "Updated Nov 19" PST, same build order and rotation
+- 2027-01-01 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste)
+- 2027-01-01 — NOT added: no new hotfix, Hardcore date, beta cap, class tuning or addon release; Questie newest release still v12.23.1 (already on the Addon line), wow-ui-source still 12.1.7 (71586); wowclassicforever long snippets are still the superseded Oct 15 beta block; Wowhead sections JS-only, three sources 403/404
+- 2027-01-01 — dates: sheet header sub line and footer still read 31.12.2026 (both occurrences) — left unchanged because the sheet was not edited
+- 2027-01-01 — Queue unchanged

@@ -2115,3 +2115,13 @@ Entries appear here when the server adds something to the sheet.
 - Racial check (re-read): nothing changed — the sheet keeps the October 26 finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste).
 - Not added: no new hotfix, Hardcore date, beta cap, class tuning or addon release. Questie newest release is still v12.23.1 (already on the Addon line); wow-ui-source newest Forever build still 12.1.7 (71586) from Dec 18.
 - Sheet dates already read 31.12.2026 (both occurrences) — left unchanged because the sheet was not edited. Queue unchanged. Source: wow_digest/dane/2026-12-31_delta.txt
+
+## 2027-01-01 00:07 — no sheet change
+- **Nothing new for your hunter.** The delta flagged 21 sections, but a section-by-section compare against the December 31 collection shows only 4 sections differ — and none of them has a hunter fact. The sheet stays as it is (dated **31.12.2026**).
+- **stillsixty news:** only its "Official sources checked" timestamps moved (Dec 31, 23:35 UTC and Jan 1, 00:01 UTC). No new blue post — the Mage tuning item is still the December 21/22 one.
+- **Forever Era (news + hunter guide):** the launch countdown box was replaced by a small "Happy 2027!" new-year banner. Build stamp unchanged (1.60.1.71619), guide text unchanged.
+- **wowf.io Beast Mastery leveling:** one digit changed in a popularity rank (Marksmanship #24 → #21). Same build order and rotation, page still "Updated Nov 19" PST.
+- **Everything else is identical** to yesterday: Blizzard news/blog, wowclassicforever patch notes, wow-forever.online, the other Hunter guides, Questie (newest release still v12.23.1), wow-ui-source, Warcraft Tavern.
+- **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste).
+- **Not added:** no new hotfix, Hardcore date, beta cap or class tuning post today. The long wowclassicforever snippets are still the superseded October 15 beta block.
+- **Queue unchanged.** Source: wow_digest/dane/2027-01-01_delta.txt (Wowhead Forever news and blue tracker are JS-only and were ignored; three sources returned HTTP 403/404)
