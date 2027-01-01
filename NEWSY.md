@@ -1713,3 +1713,12 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - 2027-01-01 — NOT added: no new hotfix, Hardcore date, beta cap, class tuning or addon release; Questie newest release still v12.23.1 (already on the Addon line), wow-ui-source still 12.1.7 (71586); wowclassicforever long snippets are still the superseded Oct 15 beta block; Wowhead sections JS-only, three sources 403/404
 - 2027-01-01 — dates: sheet header sub line and footer still read 31.12.2026 (both occurrences) — left unchanged because the sheet was not edited
 - 2027-01-01 — Queue unchanged
+
+## 2027-01-01 08:07 — no sheet change
+- **Nothing new for your hunter.** A section-by-section compare with the December 31 collection shows only 3 sections differ, and none of them has a hunter fact. The sheet keeps its texts and its **01.01.2027** date.
+- **Blizzard news (WoW):** only the "N days ago" counters moved (13 → 4, 10 → 1, etc.). Same posts: Forever raids live, Hardcore ruleset Feb 4, Holiday Build-a-Bundle through Jan 5, December 21 and December 18 hotfix posts (read before).
+- **wowf.io Beast Mastery leveling:** one digit changed in a popularity rank (Marksmanship #21 → #23). Same build order, rotation, page still "Updated Nov 19" PST.
+- **wowforeverbuilds — News (new in this collection):** the feed is old November 10–22 posts (Stormstrike nerf, Windfury, UBRS, dungeon resets 5/hour, Blackmaw Hold exploit, Seed Hybridizer) — all of it is already on the sheet from the November runs. The only hunter line is the Nov 11 "fix Feral, Hunter, Priest and Shaman bugs" entry, also already covered.
+- **stillsixty Hunter 1-60:** text identical (races, build order, rotation). Its race text still shows the pre-Oct 26 numbers (Wind Blessed 2%, Ruthless 2%) — superseded, not re-added.
+- **Racial check (re-read):** nothing changed — Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision +1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste.
+- **Not added:** no new hotfix, Hardcore date, beta cap, addon release (Questie newest still v12.23.1) or client build. Queue unchanged. Source: wow_digest/dane/2027-01-01_delta.txt

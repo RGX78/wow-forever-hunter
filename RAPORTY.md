@@ -2125,3 +2125,9 @@ Entries appear here when the server adds something to the sheet.
 - **Racial check (re-read):** nothing changed — the sheet keeps the **October 26** finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste).
 - **Not added:** no new hotfix, Hardcore date, beta cap or class tuning post today. The long wowclassicforever snippets are still the superseded October 15 beta block.
 - **Queue unchanged.** Source: wow_digest/dane/2027-01-01_delta.txt (Wowhead Forever news and blue tracker are JS-only and were ignored; three sources returned HTTP 403/404)
+
+## 2027-01-01 08:07 — no sheet change
+- Today's delta had nothing new for your hunter: only the "days ago" counters on Blizzard's news page changed, plus one number in a wowf.io popularity ranking (Marksmanship #21 → #23).
+- The wowforeverbuilds feed showed up in the collection for the first time, but all its posts are from November 10–22 and every hunter-relevant line (Nov 11 hunter bug fixes, dungeon resets 5 per hour, Stormshroud Armor nerf, Seed Hybridizer) is already in your sheet.
+- Racial check re-read: no change — your Dwarf racials are still Big Game Hunter 5% vs Beasts, Artisan's Precision +1% hit, Stoneform, Find Treasure.
+- No new hotfix, no class tuning, no addon update (Questie is still v12.23.1), no new client build. Sheet text untouched and still dated 01.01.2027. Details in NEWSY.md.
