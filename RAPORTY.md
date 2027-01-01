@@ -2131,3 +2131,13 @@ Entries appear here when the server adds something to the sheet.
 - The wowforeverbuilds feed showed up in the collection for the first time, but all its posts are from November 10–22 and every hunter-relevant line (Nov 11 hunter bug fixes, dungeon resets 5 per hour, Stormshroud Armor nerf, Seed Hybridizer) is already in your sheet.
 - Racial check re-read: no change — your Dwarf racials are still Big Game Hunter 5% vs Beasts, Artisan's Precision +1% hit, Stoneform, Find Treasure.
 - No new hotfix, no class tuning, no addon update (Questie is still v12.23.1), no new client build. Sheet text untouched and still dated 01.01.2027. Details in NEWSY.md.
+
+## 2027-01-01 16:07 — no sheet change
+- **Nothing new for your hunter.** The delta flagged 4 changed sections out of 21, and none of them has a hunter fact. Sheet text and its 01.01.2027 date are untouched.
+- **Blizzard news (WoW):** only the "N days ago" counters moved (10 → 11, 13 → 14, 20 → 23). Same posts as before: Forever raids live, Hardcore ruleset February 4, Holiday Build-a-Bundle through January 5, hotfix posts of December 21 and December 18.
+- **stillsixty — News:** only the "official sources checked" timestamps moved (15:59 → 16:00). No new blue post.
+- **stillsixty Hunter 1-60:** same races, build order and rotation — only the "checked Jan 1" stamps changed. Its Human/Skyborne numbers are still the old ones (Ruthless 2%, Wind Blessed 2%) — superseded, not re-added.
+- **wowf.io Beast Mastery leveling:** three digits changed in popularity ranks (#5 BM / #18 MM / #27 SV). Same build order, page still "Updated Nov 19" PST.
+- **Camping buff line (Dec 18 hotfix)** repeated in the delta again: camping buffs are no longer lost when you get a similar buff — already on the sheet, not re-added.
+- **Racial check (re-read):** no racial or passive value changed — Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage; Troll Beast Slaying 5% + Berserking 15 s; Human Ruthless 1% crit + 10% Spirit; Skyborne Wind Blessed 3% haste.
+- **Not added:** no new hotfix, Hardcore date, beta cap, class tuning or addon release (Questie still v12.23.1). Queue unchanged. Source: wow_digest/dane/2027-01-01_delta.txt (Wowhead sections are JS-only, ignored)
