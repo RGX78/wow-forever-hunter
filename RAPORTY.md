@@ -2141,3 +2141,11 @@ Entries appear here when the server adds something to the sheet.
 - **Camping buff line (Dec 18 hotfix)** repeated in the delta again: camping buffs are no longer lost when you get a similar buff — already on the sheet, not re-added.
 - **Racial check (re-read):** no racial or passive value changed — Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage; Troll Beast Slaying 5% + Berserking 15 s; Human Ruthless 1% crit + 10% Spirit; Skyborne Wind Blessed 3% haste.
 - **Not added:** no new hotfix, Hardcore date, beta cap, class tuning or addon release (Questie still v12.23.1). Queue unchanged. Source: wow_digest/dane/2027-01-01_delta.txt (Wowhead sections are JS-only, ignored)
+
+## 2027-01-02 00:07 — no sheet change
+- **Nothing new for your hunter.** The delta flagged 21 changed sections, but 17 of them are byte-identical to January 1; of the 4 that differ, none has a hunter fact. Sheet text and its 01.01.2027 date are untouched.
+- **stillsixty — News:** only the "sources checked" timestamps moved (16:00 → 23:07 UTC, "update delayed"). **stillsixty Hunter 1-60:** one added notice line ("Showing saved posts; current official revisions could not be confirmed") — same races, build order and rotation.
+- **wowf.io Beast Mastery leveling:** popularity ranks shifted (#5 → #3 BM, #18 → #22 MM, #27 → #28 SV). Page still "Updated Nov 19" PST.
+- **Questie:** one test-only commit on Jan 1; newest release is still v12.23.1 (already on the Addon line).
+- **Racial check (re-read):** nothing changed — Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage; Troll Beast Slaying 5% + Berserking 15 s; Human Ruthless 1% crit + 10% Spirit; Skyborne Wind Blessed 3% haste.
+- **Not added:** no new hotfix, Hardcore date, beta cap, class tuning or addon release. Queue unchanged. Source: wow_digest/dane/2027-01-02_delta.txt (Wowhead sections JS-only, ignored)
