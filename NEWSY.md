@@ -1742,3 +1742,10 @@ Rule: **do not add again** anything from the "Already in the sheet" list. Log ne
 - **Racial check (re-read):** no racial or passive value changed — Dwarf Big Game Hunter 5% vs Beasts + Artisan's Precision 1% hit + Stoneform + Find Treasure; Orc Command +5% pet damage + Blood Fury 2 min; Troll Beast Slaying 5% + Berserking 15 s; Human Ruthless 1% crit + 10% Spirit; Skyborne Wind Blessed 3% haste.
 - **Not added:** no new hotfix, Hardcore date (still February 4), beta cap, class tuning or addon release. Permanent items on the sheet (raids live, BCCA: Fury of the Sunwell January 14, Holiday Build-a-Bundle through January 5) are unchanged. Queue unchanged.
 - Source: wow_digest/dane/2027-01-02_delta.txt (Wowhead sections are JS-only, ignored; three sources returned 403/404)
+
+## 2027-01-02 08:07 — sheet updated (Questie)
+- 2027-01-02 — Addon Questie: Jan 2 commits add the new Forever mailboxes, more townsfolk for Forever, and limit the "New Year Celebrations!" quest to Dec 31 only; still v12.23.1 (nothing new to download), no new hunter quest data (Questie GitHub commits, Jan 2) → Zones & Dungeons (Addon line)
+- 2027-01-02 — Nothing else new for the hunter: Blizzard news only moved its "N days ago" counters (one became "a month"); stillsixty news only moved its checked stamps and shows "update delayed"; stillsixty Hunter 1-60 same races/rotation plus the "saved posts" notice; wowf.io BM leveling only popularity ranks (#13 BM / #26 MM); wow-ui-source, patch notes, Forever Era, Warcraft Tavern, wowforeverbuilds identical
+- 2027-01-02 — Racial check (re-read): no racial or passive value changed; sheet keeps the Oct 26 finals (Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste)
+- 2027-01-02 — Not added: no new hotfix, Hardcore date (still Feb 4), beta cap, class tuning or client build; Camping buff line from the Dec 18 hotfix already on the sheet
+- 2027-01-02 — Dates: sheet header sub line and footer already read 02.01.2027 (both occurrences)

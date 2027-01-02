@@ -2149,3 +2149,9 @@ Entries appear here when the server adds something to the sheet.
 - **Questie:** one test-only commit on Jan 1; newest release is still v12.23.1 (already on the Addon line).
 - **Racial check (re-read):** nothing changed — Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage; Troll Beast Slaying 5% + Berserking 15 s; Human Ruthless 1% crit + 10% Spirit; Skyborne Wind Blessed 3% haste.
 - **Not added:** no new hotfix, Hardcore date, beta cap, class tuning or addon release. Queue unchanged. Source: wow_digest/dane/2027-01-02_delta.txt (Wowhead sections JS-only, ignored)
+
+## 2027-01-02 08:07 — added to the sheet
+- **Questie update added (Zones & Dungeons tab, Addon line):** the Jan 2 commits make the addon show the **new Forever mailboxes**, add more **townsfolk for Forever**, and limit the **"New Year Celebrations!"** quest to December 31 only. Still **v12.23.1** — nothing new to download, and no new hunter quest data, so your quest route does not change.
+- **Nothing else new for your hunter.** Blizzard news only moved its "N days ago" counters (one became "a month"); stillsixty news only moved its checked stamps and now shows "update delayed"; stillsixty Hunter 1-60 has the same races and rotation plus a "saved posts" notice; wowf.io Beast Mastery leveling only changed popularity ranks (#13 BM / #26 MM).
+- **Racial check (re-read):** nothing changed — Dwarf Big Game Hunter 5% vs Beasts, Artisan's Precision 1% hit, Stoneform, Find Treasure; Orc Command +5% pet damage, Blood Fury 2 min; Troll Beast Slaying 5%, Berserking 15 s; Human Ruthless 1% crit, 10% Spirit; Skyborne Wind Blessed 3% haste.
+- **Not added:** no new hotfix, Hardcore date (still February 4), beta cap, class tuning or client build. Sheet dates already read 02.01.2027 (both occurrences). Queue unchanged. Source: wow_digest/dane/2027-01-02_delta.txt (Wowhead sections are JS-only, ignored)
